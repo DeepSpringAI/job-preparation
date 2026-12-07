@@ -11,10 +11,10 @@ Created: 2026-12-07. This is a public repository; keep only non-sensitive status
 
 | Priority | Company | Exact role | Location | Official posting | Resume | Status | Last checked | Submitted date | Next action |
 |---:|---|---|---|---|---|---|---|---|---|
-| 1 | Crucibl AI | Forward Deployed Engineer | San Francisco, hybrid | [Ashby](https://jobs.ashbyhq.com/crucibl/eb7299ea-602e-4b85-806c-f27b19c890d6) | FDE V5 | Needs candidate input | 2026-12-07 | — | Live form reviewed; confirm resume claims and duplicate history, then complete pilot review |
-| 2 | Kastle | Forward Deployed Engineer | San Francisco, onsite | [Ashby](https://jobs.ashbyhq.com/kastle/a4bd5818-3b58-4e6d-880c-2c4ca2d989f6) | FDE V5 | Needs candidate input | 2026-12-07 | — | Live form reviewed; await Crucibl pilot validation and candidate-confirmed resume |
-| 3 | Brighterway | Forward Deployed Engineer | San Francisco, onsite | [Ashby](https://jobs.ashbyhq.com/brighterway/d1d43691-4598-4677-80c4-4c6331adf8b7) | FDE V5 | Needs candidate input | 2026-12-07 | — | Live form reviewed; await Crucibl pilot validation and candidate-confirmed resume |
-| 4 | Invisible Technologies | Staff Software Engineer (Forward Deployed) | Bay Area, hybrid | [Greenhouse](https://job-boards.greenhouse.io/invisibletech/jobs/4697593101) | FDE V5 | Needs candidate input | 2026-12-07 | — | Live form and AI guidelines reviewed; confirm claims, MLOps scope, preferences and personal declaration |
+| 1 | Crucibl AI | Forward Deployed Engineer | San Francisco, hybrid | [Ashby](https://jobs.ashbyhq.com/crucibl/eb7299ea-602e-4b85-806c-f27b19c890d6) | FDE V5 | Needs candidate input | 2026-12-07 | — | PDF uploaded; complete remaining candidate answer and obtain explicit pilot submission approval |
+| 2 | Kastle | Forward Deployed Engineer | San Francisco, onsite | [Ashby](https://jobs.ashbyhq.com/kastle/a4bd5818-3b58-4e6d-880c-2c4ca2d989f6) | FDE V5 | Needs candidate input | 2026-12-07 | — | Live form reviewed; await Crucibl pilot validation and approval |
+| 3 | Brighterway | Forward Deployed Engineer | San Francisco, onsite | [Ashby](https://jobs.ashbyhq.com/brighterway/d1d43691-4598-4677-80c4-4c6331adf8b7) | FDE V5 | Needs candidate input | 2026-12-07 | — | Live form reviewed; await Crucibl pilot validation and approval |
+| 4 | Invisible Technologies | Staff Software Engineer (Forward Deployed) | Bay Area, hybrid | [Greenhouse](https://job-boards.greenhouse.io/invisibletech/jobs/4697593101) | FDE V5 | Needs candidate input | 2026-12-07 | — | Live form and AI guidelines reviewed; complete MLOps rating and remaining preferences; candidate completes personal declaration |
 | 5 | Guidewire | Senior Machine Learning Platform Engineer | San Mateo, hybrid | [JR_14836](https://www.guidewire.com/about/careers/jobs/senior-machine-learning-platform-engineer-jr_14836) | ML V5 (reference only) | Manual required | 2026-12-07 | — | Candidate independently authors and submits application; employer prohibits bot-generated applications/information |
 
 Invisible alternate (not authorized for automatic submission): [Software Engineer (Forward Deployed)](https://job-boards.greenhouse.io/invisibletech/jobs/4697599101). Use only if candidate approves switching from Staff.
@@ -38,8 +38,8 @@ See [Codex execution prompt](2026-12-07-wave-1-codex-application-prompt.md).
 ## Execution checkpoint — 2026-12-07
 
 - Confirmed submitted: 0. Ready for submission approval: 0. Awaiting candidate input: 4. Manual required: 1. Closed: 0. Already applied: 0 confirmed. Submission unverified: 0.
-- All four eligible exact requisitions display live application forms. No duplicate submissions appear in this tracker; candidate history outside this repository has not been verified.
-- Crucibl pilot: official posting and full form reviewed. Resume A selected. Private two-page PDF generated; extracted text matches every source line and both rendered pages reviewed. No resume uploaded pending confirmation of shareable claims and precise MLflow responsibilities. Contact/legal/office-attendance facts remain incomplete; no submission attempted. No cover-letter or written screening field displayed.
+- All four eligible exact requisitions display live application forms. No duplicate submissions appear in this tracker; candidate confirms no prior applications to these roles.
+- Crucibl pilot: official posting and full form reviewed. Resume A selected. Private two-page PDF generated; extracted text matches every source line and both rendered pages reviewed. Candidate confirmed shareable resume claims and MLflow scope; PDF uploaded to the pilot. Verified contact and candidate-confirmed office/work-authorization/age answers entered. Sponsorship answer and explicit submission approval remain pending; no submission attempted. No cover-letter or written screening field displayed.
 - Kastle and Brighterway: official postings and forms reviewed, currently requesting name, email and resume. No AI-use prohibition displayed on reviewed posting/form surfaces; this is not a claim of employer-wide policy clearance. Hold preparation/submission until pilot review.
 - Invisible: exact Staff role open; official guidelines allow accurate AI-assisted resume formatting. Form includes MLOps rating, location, office attendance, travel, authorization/sponsorship and a candidate accuracy declaration. Declaration and voluntary self-identification remain for candidate action. No application submitted.
 - Guidewire: exact JR_14836 page and Apply link live; bot-generated application/information prohibition reverified. Candidate must independently author, fill, upload and submit using the official posting link. Resume B remains reference only; no application content generated.
@@ -51,3 +51,5 @@ See [Codex execution prompt](2026-12-07-wave-1-codex-application-prompt.md).
 - [Kastle](2026-12-07-kastle-interview-preparation.md)
 - [Brighterway](2026-12-07-brighterway-interview-preparation.md)
 - [Invisible Technologies](2026-12-07-invisible-interview-preparation.md)
+
+- Candidate checkpoint: approved resume business claims and MLflow scope confirmed for external use; duplicate-history check answered. Additional candidate facts retained privately. Crucibl PDF upload verified by displayed filename; submission remains unattempted.
