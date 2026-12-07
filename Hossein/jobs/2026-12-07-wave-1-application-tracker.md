@@ -1,6 +1,6 @@
 # Wave 1 — Bay Area AI application tracker
 
-Created: 2026-12-07. This is a public repository; keep only non-sensitive status metadata here. Store application answers, confirmations, contact details, screenshots and generated PDFs privately. No applications have been submitted; execution review is in progress.
+Created: 2026-12-07. This is a public repository; keep only non-sensitive status metadata here. Store application answers, confirmations, contact details, screenshots and generated PDFs privately. Current outcome: Crucibl submitted and confirmed; remaining applications are in preparation/review.
 
 ## Resume sources
 
@@ -11,10 +11,10 @@ Created: 2026-12-07. This is a public repository; keep only non-sensitive status
 
 | Priority | Company | Exact role | Location | Official posting | Resume | Status | Last checked | Submitted date | Next action |
 |---:|---|---|---|---|---|---|---|---|---|
-| 1 | Crucibl AI | Forward Deployed Engineer | San Francisco, hybrid | [Ashby](https://jobs.ashbyhq.com/crucibl/eb7299ea-602e-4b85-806c-f27b19c890d6) | FDE V5 | Ready for approval | 2026-12-07 | — | All required pilot fields completed; obtain explicit submission approval |
-| 2 | Kastle | Forward Deployed Engineer | San Francisco, onsite | [Ashby](https://jobs.ashbyhq.com/kastle/a4bd5818-3b58-4e6d-880c-2c4ca2d989f6) | FDE V5 | Needs candidate input | 2026-12-07 | — | Live form reviewed; await Crucibl pilot validation and approval |
-| 3 | Brighterway | Forward Deployed Engineer | San Francisco, onsite | [Ashby](https://jobs.ashbyhq.com/brighterway/d1d43691-4598-4677-80c4-4c6331adf8b7) | FDE V5 | Needs candidate input | 2026-12-07 | — | Live form reviewed; await Crucibl pilot validation and approval |
-| 4 | Invisible Technologies | Staff Software Engineer (Forward Deployed) | Bay Area, hybrid | [Greenhouse](https://job-boards.greenhouse.io/invisibletech/jobs/4697593101) | FDE V5 | Needs candidate input | 2026-12-07 | — | Live form and AI guidelines reviewed; complete MLOps rating and remaining preferences; candidate completes personal declaration |
+| 1 | Crucibl AI | Forward Deployed Engineer | San Francisco, hybrid | [Ashby](https://jobs.ashbyhq.com/crucibl/eb7299ea-602e-4b85-806c-f27b19c890d6) | FDE V5 | Submitted — confirmed | 2026-12-07 | 2026-12-07 | Await employer response; review status in 7–10 business days if no response |
+| 2 | Kastle | Forward Deployed Engineer | San Francisco, onsite | [Ashby](https://jobs.ashbyhq.com/kastle/a4bd5818-3b58-4e6d-880c-2c4ca2d989f6) | FDE V5 | Ready for approval | 2026-12-07 | — | Name, email and approved PDF entered; obtain explicit submission approval |
+| 3 | Brighterway | Forward Deployed Engineer | San Francisco, onsite | [Ashby](https://jobs.ashbyhq.com/brighterway/d1d43691-4598-4677-80c4-4c6331adf8b7) | FDE V5 | Ready for approval | 2026-12-07 | — | Name, email and approved PDF entered; obtain explicit submission approval |
+| 4 | Invisible Technologies | Staff Software Engineer (Forward Deployed) | Bay Area, hybrid | [Greenhouse](https://job-boards.greenhouse.io/invisibletech/jobs/4697593101) | FDE V5 | Needs candidate input | 2026-12-07 | — | PDF and verified fields entered; review MLOps/travel choices, confirm on-call willingness, personally complete accuracy declaration, then approve submission |
 | 5 | Guidewire | Senior Machine Learning Platform Engineer | San Mateo, hybrid | [JR_14836](https://www.guidewire.com/about/careers/jobs/senior-machine-learning-platform-engineer-jr_14836) | ML V5 (reference only) | Manual required | 2026-12-07 | — | Candidate independently authors and submits application; employer prohibits bot-generated applications/information |
 
 Invisible alternate (not authorized for automatic submission): [Software Engineer (Forward Deployed)](https://job-boards.greenhouse.io/invisibletech/jobs/4697599101). Use only if candidate approves switching from Staff.
@@ -55,3 +55,13 @@ See [Codex execution prompt](2026-12-07-wave-1-codex-application-prompt.md).
 - Candidate checkpoint: approved resume business claims and MLflow scope confirmed for external use; duplicate-history check answered. Additional candidate facts retained privately. Crucibl PDF upload verified by displayed filename; submission remains unattempted.
 
 - Pilot checkpoint: remaining required candidate answer entered and verified. Crucibl is ready for explicit submission approval. No submission attempted or confirmed.
+
+## Latest execution checkpoint — 2026-12-07
+
+- Confirmed submitted: 1. Ready for approval: 2. Awaiting candidate input: 1. Manual required: 1. Closed: 0. Already applied: 0. Submission unverified: 0.
+- Crucibl: candidate explicitly authorized final choices and submission; submitted once. Official confirmation page displayed Success and a thank-you-for-applying message. Private receipt kept outside the repository. Confirmation status: confirmed on page.
+- Kastle: exact Forward Deployed Engineer application prepared with verified name/email and approved Resume A PDF; upload filename displayed. No screening answers or cover letter requested. Not submitted; approval pending.
+- Brighterway: exact Forward Deployed Engineer application prepared with verified name/email and approved Resume A PDF; upload filename displayed. No screening answers or cover letter requested. Not submitted; approval pending.
+- Invisible: exact Staff application partly completed and Resume A upload verified. MLOps working-experience rating selected based on approved experience; remaining candidate review and personal declaration required. Not submitted.
+- Guidewire: manual route unchanged; candidate independently authors and submits. No application generated or submitted.
+- Next actions: approve Kastle/Brighterway; finish candidate-only requirements and review Invisible. Continue tracking recruiter replies after confirmed submissions; no automatic outreach or reminders created. Earlier checkpoints above are historical.
