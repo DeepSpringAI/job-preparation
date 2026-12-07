@@ -54,3 +54,19 @@ Question 1 posed; candidate response and coaching not yet recorded.
 The customer describes three activities in the current investment research workflow: gathering company information from documents and public sources (60% of analyst time), analyzing and comparing investment opportunities (30%), and making the final investment recommendation (10%). The customer wants the agent to perform the entire workflow. You have four weeks for the first deliverable. Which part would you prioritize, and how would you explain your decision to the customer?
 
 The percentages are hypothetical training assumptions, not observed customer data.
+
+### Question 2 — Candidate answer and coaching
+
+**Candidate answer:** Prioritize information gathering because it consumes the most analyst time, but implement enough analysis and ranking to guide the search and assess the quality of the evidence. Keep final investment decisions with humans. Use an iterative loop to refine search criteria and document analysis.
+
+**Strengths:** Value-based prioritization, recognition of workflow interdependence, iterative retrieval and reasoning, evidence quality assessment, human-in-the-loop decisions, and feedback.
+
+**Improvements:** Consider data access, implementation feasibility and risk before committing. Establish a baseline and measure net analyst time saved, including verification and correction. Scope the analysis component to relevance, evidence quality, and missing information rather than sophisticated investment judgment. Distinguish within-run research refinement from human feedback across cases; bound the research loop by evidence coverage, time and cost. Preserve citations and surface uncertainty.
+
+**Interview-ready answer:** I would prioritize information gathering because it accounts for 60% of analysts' time, provided the necessary data is accessible and the automation is feasible. However, I would not treat information gathering as an isolated activity. Effective research requires understanding downstream analytical objectives. I would build an iterative workflow in which the AI gathers information, evaluates its relevance and quality, identifies gaps, and refines its search. I would keep final investment decisions with the human expert while incorporating their feedback to improve the system over time. For the initial four-week MVP, I would measure time savings, completeness, and accuracy of the research output.
+
+### Question 3 — Managing stakeholder expectations
+
+The head of the investment team rejects your proposed MVP: “I don't want just a research assistant. I want the AI to tell us which companies we should invest in. Otherwise, what's the point?” You have four weeks and believe autonomous investment recommendations cannot be made reliably in that time. How would you respond and align the customer around a valuable, credible deliverable without simply rejecting their ambition?
+
+This hypothetical question tests stakeholder management, expectation setting, negotiation, and phased delivery. No real investment decision is requested.
