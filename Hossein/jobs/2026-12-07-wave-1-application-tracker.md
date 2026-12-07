@@ -1,6 +1,6 @@
 # Wave 1 — Bay Area AI application tracker
 
-Created: 2026-12-07. This is a public repository; keep only non-sensitive status metadata here. Store application answers, confirmations, contact details, screenshots and generated PDFs privately. Current outcome: all four eligible applications submitted and confirmed; Guidewire remains manual.
+Created: 2026-12-07. This is a public repository; keep only non-sensitive status metadata here. Store application answers, confirmations, contact details, screenshots and generated PDFs privately. Current outcome: five submissions recorded — four confirmed on employer pages, plus Guidewire manually submitted as reported by the candidate (confirmation not independently verified).
 
 ## Resume sources
 
@@ -15,13 +15,13 @@ Created: 2026-12-07. This is a public repository; keep only non-sensitive status
 | 2 | Kastle | Forward Deployed Engineer | San Francisco, onsite | [Ashby](https://jobs.ashbyhq.com/kastle/a4bd5818-3b58-4e6d-880c-2c4ca2d989f6) | FDE V5 | Submitted — confirmed | 2026-12-07 | 2026-12-07 | Await employer response; review status in 7–10 business days if no response |
 | 3 | Brighterway | Forward Deployed Engineer | San Francisco, onsite | [Ashby](https://jobs.ashbyhq.com/brighterway/d1d43691-4598-4677-80c4-4c6331adf8b7) | FDE V5 | Submitted — confirmed | 2026-12-07 | 2026-12-07 | Await employer response; review status in 7–10 business days if no response |
 | 4 | Invisible Technologies | Staff Software Engineer (Forward Deployed) | Bay Area, hybrid | [Greenhouse](https://job-boards.greenhouse.io/invisibletech/jobs/4697593101) | FDE V5 | Submitted — confirmed | 2026-12-07 | 2026-12-07 | Await employer response; confirmation says next few business days |
-| 5 | Guidewire | Senior Machine Learning Platform Engineer | San Mateo, hybrid | [JR_14836](https://www.guidewire.com/about/careers/jobs/senior-machine-learning-platform-engineer-jr_14836) | ML V5 (reference only) | Manual required | 2026-12-07 | — | Candidate independently authors and submits application; employer prohibits bot-generated applications/information |
+| 5 | Guidewire | Senior Machine Learning Platform Engineer | San Mateo, hybrid | [JR_14836](https://www.guidewire.com/about/careers/jobs/senior-machine-learning-platform-engineer-jr_14836) | ML V5 PDF supplied for manual use; uploaded version not independently verified | Submitted — candidate reported | 2026-12-07 | 2026-12-07 (candidate reported) | Await employer response; confirmation receipt not independently verified; do not resubmit |
 
 Invisible alternate (not authorized for automatic submission): [Software Engineer (Forward Deployed)](https://job-boards.greenhouse.io/invisibletech/jobs/4697599101). Use only if candidate approves switching from Staff.
 
 ## Status vocabulary
 
-Not started; Reviewing; Needs candidate input; Ready for approval; Submitted — confirmed; Submission unverified; Manual required; Blocked; Closed; Already applied; Recruiter response; Interview scheduled; Rejected; Offer; Withdrawn.
+Not started; Reviewing; Needs candidate input; Ready for approval; Submitted — confirmed; Submitted — candidate reported; Submission unverified; Manual required; Blocked; Closed; Already applied; Recruiter response; Interview scheduled; Rejected; Offer; Withdrawn.
 
 ## Audit log
 
@@ -80,3 +80,10 @@ See [Codex execution prompt](2026-12-07-wave-1-codex-application-prompt.md).
 - Crucibl, Kastle and Brighterway: prior confirmed submissions stand. All four used approved Resume A; approved master resumes were unchanged.
 - Guidewire JR_14836: manual handoff remains. Candidate must independently author and complete the application through the official link in the table; Resume B is background reference only. No application generated, filled, uploaded or submitted for Guidewire. Candidate can report the outcome for a later tracker update.
 - Follow-up: await Invisible response over the next few business days; review other application statuses after 7–10 business days if no response. No recruiter outreach or scheduled automation created. Earlier checkpoints are historical.
+
+## Guidewire manual submission update — 2026-12-07
+
+- Candidate reports personally completing and submitting Guidewire Senior Machine Learning Platform Engineer, JR_14836. Recorded as Submitted — candidate reported. Confirmation status: employer receipt/page not independently inspected. No automated submission attempted.
+- Approved Resume B was provided as an unchanged-wording PDF for manual use; the actual uploaded document was not independently verified.
+- Current totals: five submissions recorded, comprising four employer-page-confirmed submissions and one candidate-reported manual submission. Ready for approval: 0. Awaiting application input: 0. Manual applications still to complete: 0. Closed: 0. Blocked: 0. No agent submission with an uncertain outcome.
+- Next action: await employer response; review status after 7–10 business days if no response. Candidate may provide confirmation evidence privately for later verification; do not submit again. All earlier checkpoints are historical.
