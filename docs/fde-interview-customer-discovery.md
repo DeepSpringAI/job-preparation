@@ -35,3 +35,22 @@ Answer in approximately 60–90 seconds. Focus on the discovery process rather t
 ## Session log
 
 Question 1 posed; candidate response and coaching not yet recorded.
+
+
+## Practice round: Workflow discovery and prioritization
+
+### Question 1 — First customer meeting
+
+**Candidate answer:** Interview a subject matter expert and examine historical investment cases to identify inputs, outputs, intermediate steps, reasoning, and criteria for a successful investment. Convert the process into structured steps.
+
+**Strengths:** SME engagement, historical case analysis, workflow decomposition, and domain-specific decision criteria.
+
+**Coaching:** Also identify pain points and time-consuming bottlenecks, establish measurable business and product success criteria, distinguish automation from expert judgment, and scope a feasible initial deliverable. Historical investment outcomes are not necessarily immediate or reliable measures of the AI product's value.
+
+**Interview-ready answer:** My first step would be to understand the existing workflow rather than immediately design an AI solution. I would work closely with subject matter experts and examine representative historical cases to understand the inputs, outputs, intermediate steps, business rules, and decision criteria. At the same time, I would identify major bottlenecks, understand which steps consume the most time, and distinguish repetitive activities from those requiring expert judgment. Based on that discovery, I would establish measurable success criteria with the customer and identify a high-value, feasible part of the workflow that we could automate within the initial four-week delivery window.
+
+### Question 2 — Prioritizing the first deliverable
+
+The customer describes three activities in the current investment research workflow: gathering company information from documents and public sources (60% of analyst time), analyzing and comparing investment opportunities (30%), and making the final investment recommendation (10%). The customer wants the agent to perform the entire workflow. You have four weeks for the first deliverable. Which part would you prioritize, and how would you explain your decision to the customer?
+
+The percentages are hypothetical training assumptions, not observed customer data.
