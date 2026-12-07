@@ -148,3 +148,23 @@ The customer wants an LLM agent to automate the following steps: calculate finan
 **Interview question:** How would you determine which steps should use generative AI and which should use conventional software? How would you explain the trade-off to the customer?
 
 This hypothetical drill tests technology selection, deterministic versus probabilistic computation, cost, reliability, maintainability, and product judgment. The scenario is a design exercise, not an investment recommendation.
+
+### Question 7 — Candidate answer and coaching
+
+**Candidate answer:** Financial calculations and mandatory investment exclusions should not rely directly on an LLM because its outputs can be probabilistic and incorrect. Extraction from unstructured documents and research summary generation are better suited to LLMs. Generative AI can still generate conventional code for calculations and eligibility checks, which can be validated against historical data and expected results.
+
+**Strengths:** Appropriate technology selection, hybrid architecture, awareness of hallucination risks, and the distinction between AI as a runtime reasoning engine and AI as a software development accelerator.
+
+**Improvements:** Variability in wording is acceptable, but factual errors in extraction or summaries are not. Ground claims in sources, validate extracted values, retain provenance, and route missing or ambiguous inputs to review instead of silently passing or rejecting a company. Deterministic code can be consistently wrong: review generated code, test independently verified expected outputs, boundary conditions, missing values, units, periods and division by zero, and version the validated implementation. Avoid unnecessary runtime regeneration. Use deterministic components where appropriate and constrain model authority.
+
+**Interview-ready answer:** I would distinguish between tasks that require deterministic correctness and those that require semantic understanding. Financial calculations and mandatory investment rules should be implemented using conventional software because they require accuracy, consistency, and reproducibility. Information extraction and research synthesis are better suited to LLMs, provided that we implement appropriate validation, source grounding, and uncertainty handling. However, we can still leverage generative AI to accelerate the implementation of deterministic components by generating code, validating it against historical cases and edge conditions, and deploying it as a conventional software component. My objective would be to leverage AI wherever it adds value without introducing unnecessary uncertainty, cost, or complexity into the production system.
+
+**Vocabulary:** Hybrid AI architecture; deterministic execution; probabilistic reasoning; source grounding; code generation versus runtime inference; deterministic business rules.
+
+### Question 8 — Production troubleshooting and customer communication
+
+The research assistant has been deployed and was working well. Typical end-to-end research requests took about 30 seconds. Starting this morning, users report that similar requests sometimes take two or three minutes. The customer is concerned, and the cause is unknown. The workflow retrieves documents, calls external data APIs, makes multiple LLM calls, and generates a structured report.
+
+**Interview question:** What would you do in the first hour? How would you identify the bottleneck, decide on immediate mitigation, and communicate with the customer while the root cause is still unknown?
+
+This is a hypothetical bridge into production engineering and incident response, not a claim about a previous employer or measured system performance. Focus on diagnostic reasoning rather than memorizing tools or statistical calculations.
