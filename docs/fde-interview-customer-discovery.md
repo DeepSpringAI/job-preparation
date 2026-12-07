@@ -128,3 +128,23 @@ You have committed to a four-week pilot. At the end of week one, the customer's 
 **Interview question:** How would you handle the dependency, communicate with the business sponsor and security team, and keep delivering meaningful progress without compromising data security or misleading the customer about what has been validated?
 
 This hypothetical drill tests dependency management, parallel workstreams, stakeholder communication, security constraints, and delivery ownership.
+
+### Question 6 — Candidate answer and coaching
+
+**Candidate answer:** Acknowledge the importance of security and avoid bypassing or jeopardizing it. Communicate that real production-data performance cannot be validated without access. Seek authorized schemas, representative samples, or synthetic data, collaborating with domain experts to validate representativeness. Build the foundational workflow, configurable architecture, and evaluation harness in parallel, leaving room for adjustments. When access is approved, refine and integrate faster than starting from scratch.
+
+**Strengths:** Security awareness, dependency mitigation, schema-based development, SME collaboration, synthetic data, configurable architecture, evaluation readiness, and transparent communication of validation limitations.
+
+**Improvements:** Partner with security to clarify approval requirements, ownership and timelines, and consider authorized least-privilege alternatives such as a sandbox or read-only access. Even schemas and anonymized samples may be sensitive and require approval. Rebaseline milestones with the sponsor, explicitly distinguishing a four-week prototype from production readiness. Synthetic testing can exercise interfaces, workflows and selected failure cases but cannot establish real-world accuracy, data quality, or business impact. Maintain a list of assumptions and unresolved risks; reserve time for authorized integration and acceptance testing.
+
+**Interview-ready answer:** First, I would acknowledge that security and compliance are non-negotiable, and we would not compromise them to meet a delivery deadline. However, I would look for ways to decouple engineering progress from production data availability. I would work with the security team to determine whether we could access approved data schemas, anonymized samples, or representative synthetic datasets. I would collaborate with domain experts to ensure those datasets reflect realistic business scenarios. In parallel, we could develop the foundational architecture, workflow orchestration, integration interfaces, and evaluation harness. I would communicate transparently to the business sponsor which capabilities we can demonstrate within four weeks and which aspects require validation against real customer data. Once access is approved, we would be in a better position to accelerate integration, refine our assumptions, and complete production validation.
+
+**Vocabulary:** Circumvent security controls; compromise data security; adhere to security policies; parallel workstreams; decouple development from external dependencies; rebaseline the delivery plan; residual risk; validate architectural feasibility.
+
+### Question 7 — When not to use generative AI
+
+The customer wants an LLM agent to automate the following steps: calculate financial ratios from structured financial records, exclude companies that violate mandatory investment criteria, extract relevant information from unstructured company documents, and write a research summary explaining the evidence. The customer believes using an LLM for every step will make the system more intelligent.
+
+**Interview question:** How would you determine which steps should use generative AI and which should use conventional software? How would you explain the trade-off to the customer?
+
+This hypothetical drill tests technology selection, deterministic versus probabilistic computation, cost, reliability, maintainability, and product judgment. The scenario is a design exercise, not an investment recommendation.
