@@ -168,3 +168,23 @@ The research assistant has been deployed and was working well. Typical end-to-en
 **Interview question:** What would you do in the first hour? How would you identify the bottleneck, decide on immediate mitigation, and communicate with the customer while the root cause is still unknown?
 
 This is a hypothetical bridge into production engineering and incident response, not a claim about a previous employer or measured system performance. Focus on diagnostic reasoning rather than memorizing tools or statistical calculations.
+
+### Question 8 — Candidate answer and coaching
+
+**Candidate answer:** Decompose the workflow and construct diagnostic requests that exercise or bypass individual components. Compare response times to isolate suspected bottlenecks. Inspect available logs and component/request timing metrics. Compare historical fast requests against current slow requests to detect changes in workload characteristics, system behavior, LLM response quality, or unhandled code paths. Narrow the investigation to likely causes and consider a rollback if a timely fix is not possible. The scenario's degraded latency is two to three minutes (the candidate briefly misspoke as seconds).
+
+**Strengths:** System decomposition, controlled diagnostic testing, component isolation, observability awareness, historical comparison, workload characterization, hypothesis-driven debugging, and rollback awareness.
+
+**Improvements:** Start with existing telemetry and customer-impact assessment rather than generating additional load; inspect request traces, per-stage latency, queue times, errors, retries, token counts, and P50/P95/P99 as appropriate. Compare like-for-like requests and investigate recent changes in deployment, model, prompts, configuration, traffic, external dependencies, or infrastructure. Use controlled representative tests to confirm hypotheses when telemetry is insufficient. Communicate early to the sponsor, distinguish facts from hypotheses, and establish a status-update cadence. Mitigate before full root-cause resolution where feasible; rollback only when evidence suggests it will help and it is safe. Avoid reducing mandatory correctness or security controls to improve latency. Verify recovery through monitoring and user experience.
+
+**Interview-ready answer:** My first priority would be to assess the customer impact and stabilize the system. I would examine existing telemetry, especially end-to-end latency distributions and distributed traces, to identify which stages are contributing to the degradation. I would compare slow requests with historical healthy requests and review recent changes in traffic, deployment, configuration, and external dependencies. If the telemetry is inconclusive, I would design controlled diagnostic requests to isolate components and validate my hypotheses. In parallel, I would communicate the known impact to the customer and explore safe mitigation, including a rollback if a recent change is implicated. Once service is restored, I would complete the root cause analysis and implement preventive measures.
+
+**Vocabulary:** Distributed tracing; latency breakdown; tail latency; workload characterization; hypothesis-driven debugging; incident mitigation versus resolution; regression; rollback; blast radius.
+
+### Question 9 — Retry amplification and dependency failures
+
+Following the initial investigation, traces identify an external company-data API as the primary latency bottleneck. Requests to that API increasingly return HTTP 429 (rate limit exceeded) during peak traffic. The agent automatically retries failed calls, and some workflows issue several API calls. The customer wants every report to remain complete and expects latency to return to the previous baseline.
+
+**Interview question:** How would you redesign the interaction with the external API to reduce latency and prevent retries from making the incident worse? If some data cannot be retrieved, how would the agent behave and what would you tell the customer?
+
+This hypothetical drill tests dependency resilience, rate limiting, retry strategy, graceful degradation, data freshness, and communicating trade-offs. No particular vendor or implementation is assumed. Focus on engineering concepts rather than calculations.
