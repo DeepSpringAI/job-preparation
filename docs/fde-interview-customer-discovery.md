@@ -70,3 +70,21 @@ The percentages are hypothetical training assumptions, not observed customer dat
 The head of the investment team rejects your proposed MVP: “I don't want just a research assistant. I want the AI to tell us which companies we should invest in. Otherwise, what's the point?” You have four weeks and believe autonomous investment recommendations cannot be made reliably in that time. How would you respond and align the customer around a valuable, credible deliverable without simply rejecting their ambition?
 
 This hypothetical question tests stakeholder management, expectation setting, negotiation, and phased delivery. No real investment decision is requested.
+
+### Question 3 — Candidate answer and coaching
+
+**Candidate answer:** Maximize the value of AI within the four-week time and resource constraints. Treat the initial deliverable as an intermediate step toward the customer's longer-term automation objective. Prefer a credible solution with a high probability of success over promising an ambitious result that falls short of requirements.
+
+**Strengths:** Ownership, expectation management, value optimization, incremental delivery, risk management, and alignment with long-term customer objectives.
+
+**Improvements:** Acknowledge the customer's vision first. Avoid sounding defensive about what cannot be delivered. Offer a tangible decision-support MVP (a ranked shortlist based on agreed criteria, supporting evidence, risks, and human approval), and agree on measurable milestones. Expand autonomy only if the results and risk controls justify it; do not imply that full automation is guaranteed or necessarily appropriate. The proposed shortlist remains subject to validation and feasibility within the available time.
+
+**Interview-ready answer:** I completely agree with your long-term objective. What I want to ensure is that we maximize the value of your investment within these four weeks. Rather than attempting to automate the entire decision-making process immediately, I would propose delivering a system that researches companies, ranks opportunities against your agreed criteria, and provides supporting evidence for each assessment. This would give your analysts immediate value while allowing us to validate the quality of the AI's reasoning against your experts' judgment. Once we establish that foundation, we can progressively expand automation wherever the results justify it. This approach allows us to deliver something useful within four weeks while reducing the risk of building a system that does not meet your expectations.
+
+**Vocabulary:** De-risking delivery; phased delivery; measurable milestones; stakeholder alignment.
+
+### Question 4 — User adoption and change management
+
+Four weeks later, the prototype produces accurate, evidence-backed research reports and substantially reduces initial research time in a pilot. The head of the investment team is impressed. However, analysts continue using their manual workflow and rarely use the AI system. You are responsible for the outcome, not just shipping the technology. How would you investigate why adoption is low, and what would you do next?
+
+This hypothetical exercise tests user discovery, adoption barriers, workflow integration, trust, and ownership of business outcomes. The pilot performance is assumed for the exercise, not a measured result from an actual customer.
