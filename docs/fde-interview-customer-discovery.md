@@ -88,3 +88,23 @@ This hypothetical question tests stakeholder management, expectation setting, ne
 Four weeks later, the prototype produces accurate, evidence-backed research reports and substantially reduces initial research time in a pilot. The head of the investment team is impressed. However, analysts continue using their manual workflow and rarely use the AI system. You are responsible for the outcome, not just shipping the technology. How would you investigate why adoption is low, and what would you do next?
 
 This hypothetical exercise tests user discovery, adoption barriers, workflow integration, trust, and ownership of business outcomes. The pilot performance is assumed for the exercise, not a measured result from an actual customer.
+
+### Question 4 — Candidate answer and coaching
+
+**Candidate answer:** Interview people who use the system and people who do not. Understand the value active users receive and why others do not use it, including whether they are unaware of it or tried it and disliked it. Address those concerns through incremental product changes.
+
+**Strengths:** User research across adopters and non-adopters, adoption barrier analysis, value proposition validation, product awareness, and iterative development. Avoid assuming low adoption reflects resistance to change.
+
+**Improvements:** Complement interviews with privacy-conscious usage telemetry (activation, workflow completion, repeat usage) and direct workflow observation. Identify root causes before changing the product. Potential barriers include trust, latency, poor integration, inadequate onboarding, insufficient value, and lack of control. Prioritize fixes and measure whether adoption and net productivity improve.
+
+**Interview-ready answer:** I would approach low adoption as a product discovery problem. First, I would interview both active users and non-users to understand the perceived value, adoption barriers, and unmet expectations. I would complement those interviews with usage telemetry and direct observation of the analysts' existing workflows. This would help me determine whether the problem is related to awareness, usability, trust, workflow integration, or insufficient business value. Based on these findings, I would prioritize improvements, deliver them incrementally, and measure whether adoption and productivity improve.
+
+**Vocabulary:** Qualitative feedback, quantitative telemetry, triangulation, workflow friction, adoption barriers.
+
+### Question 5 — Conflicting stakeholder requirements and scalability
+
+After interviewing users, you discover a new challenge: one investment team wants the AI to rank opportunities based primarily on financial performance; another prioritizes market growth and competitive advantage; a third wants different criteria for each industry. Each team asks for a customized version of the system. The customer expects you to support all teams without creating three separate products that are difficult to maintain.
+
+**Interview question:** How would you approach these conflicting requirements? How would you balance customer-specific customization against building a reusable, maintainable AI platform?
+
+This hypothetical drill tests requirements negotiation, abstraction, configuration versus customization, and reusable system design. No specific architecture is prescribed.
