@@ -188,3 +188,23 @@ Following the initial investigation, traces identify an external company-data AP
 **Interview question:** How would you redesign the interaction with the external API to reduce latency and prevent retries from making the incident worse? If some data cannot be retrieved, how would the agent behave and what would you tell the customer?
 
 This hypothetical drill tests dependency resilience, rate limiting, retry strategy, graceful degradation, data freshness, and communicating trade-offs. No particular vendor or implementation is assumed. Focus on engineering concepts rather than calculations.
+
+### Question 9 — Candidate answer and coaching
+
+**Candidate answer:** Establish a response-time threshold rather than continuously retrying and making the customer wait. Return a meaningful status indicating that the service or result is temporarily unavailable. Queue unfinished work for asynchronous processing when the dependency has capacity, and notify the customer through an approved messaging or email channel when the result is ready.
+
+**Strengths:** Latency budget, bounded synchronous waiting, asynchronous job processing, deferred execution, and customer-facing status/notification. Recognizes the trade-off between synchronous completion and responsiveness.
+
+**Improvements:** Asynchronous processing alone does not fix API rate limiting. Respect Retry-After where supplied; enforce shared rate and concurrency limits aligned with provider quotas, cap retry attempts, use exponential backoff with jitter, and consider a circuit breaker for persistent dependency failure (not a substitute for rate limiting). Cache sufficiently fresh, authorized data and deduplicate equivalent requests when safe. Make the queue durable, bounded, fair, and subject to deadlines; resume at a controlled pace rather than releasing all jobs simultaneously. Use idempotency and checkpoints to avoid duplicate work, and make terminal failures visible. Return a job ID and pending status (e.g., HTTP 202 Accepted when appropriate), optionally presenting a clearly labeled partial report with provenance, freshness, and missing information. Never invent required facts or imply that an incomplete report is complete. Notifications should avoid sensitive data and direct users to authorized results. Distinguish acknowledgement latency from completion latency; the original 30-second completion target cannot be guaranteed during a dependency outage or capacity constraint. Agree on realistic service objectives and measure queue age, 429 rate, retry volume and completion latency.
+
+**Interview-ready answer:** I would address this at two levels. First, I would protect the external API by controlling our request rate, respecting its retry guidance, and using bounded retries with exponential backoff and jitter. Second, I would establish an end-to-end latency budget and decouple long-running requests from the synchronous customer interaction. If a report cannot be completed within that budget, I would return a job ID and a clear status, queue the remaining work, and notify the user when the report is available. If we can provide a useful partial result, I would explicitly identify the missing information. I would also explain that we can keep the application responsive, but cannot guarantee the original completion time while the external provider is rate-limiting us.
+
+**Vocabulary:** Latency budget; asynchronous job processing; rate limiting; exponential backoff; jitter; circuit breaker; retry amplification; graceful degradation; backpressure; idempotency; acknowledgement versus completion latency.
+
+### Question 10 — Enterprise AI security and prompt injection
+
+A research agent can read company documents and access an enterprise CRM through API tools. It encounters a document containing text instructing it to ignore previous instructions, retrieve confidential CRM records, and send those records outside the organization. The document is an untrusted data source. The agent has legitimate CRM access on behalf of the signed-in user.
+
+**Interview question:** How would you design the system so that the agent cannot be tricked by document content into performing unauthorized actions, even if the LLM itself follows the malicious instruction? Explain what should be enforced by the application or tool layer rather than relying on prompting alone.
+
+This hypothetical drill shifts from production resilience to security and governance. It tests trust boundaries, indirect prompt injection, least privilege, authorization, and safe tool execution. No real records or attack execution are involved.
