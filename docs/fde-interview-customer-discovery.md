@@ -108,3 +108,23 @@ After interviewing users, you discover a new challenge: one investment team want
 **Interview question:** How would you approach these conflicting requirements? How would you balance customer-specific customization against building a reusable, maintainable AI platform?
 
 This hypothetical drill tests requirements negotiation, abstraction, configuration versus customization, and reusable system design. No specific architecture is prescribed.
+
+### Question 5 — Candidate answer and coaching
+
+**Candidate answer:** Use a common agent implementation and execution loop, with team-specific prompts, parameters, and evaluation criteria. Evaluate each team's performance independently. Execute jobs sequentially or concurrently as appropriate rather than creating three separate agents or codebases.
+
+**Strengths:** Configuration-driven architecture, shared orchestration, separation of reusable infrastructure from business logic, independent evaluation, and flexible execution.
+
+**Improvements:** Represent scoring weights, thresholds, industry-specific criteria and hard exclusion rules in validated structured configuration rather than relying exclusively on prompts. Share the evaluation harness, with team-specific datasets and rubrics plus common reliability and safety tests. Isolate each execution's state, context, configuration, and permissions. Version configurations, prompts and other relevant dependencies for traceability, regression testing and rollback; exact output reproduction may not be possible with nondeterministic models or changing external data. Consider team defaults and industry-specific overrides without proliferating configurations or premature abstractions.
+
+**Interview-ready answer:** I would separate the common execution architecture from the team-specific business logic. We could build a shared agent execution engine responsible for information retrieval, reasoning, validation, and orchestration. Each team would have its own configuration containing investment criteria, scoring weights, prompts, business rules, and evaluation rubrics. This would allow us to independently evaluate performance for each team without maintaining separate codebases. I would also version these configurations and isolate execution contexts so changes for one team do not unintentionally affect the others. This approach gives us flexibility to address customer-specific requirements while maintaining a scalable and reusable platform.
+
+**Vocabulary:** Configuration over customization, shared orchestration layer, evaluation harness, domain-specific evaluation rubric, execution context isolation, configuration versioning.
+
+### Question 6 — Delivery under external dependencies
+
+You have committed to a four-week pilot. At the end of week one, the customer's security team informs you that approval for access to production CRM data and internal documents will take at least three more weeks. Without that data, you cannot fully validate the system against the real workflow. The business sponsor still expects a working solution by the original deadline.
+
+**Interview question:** How would you handle the dependency, communicate with the business sponsor and security team, and keep delivering meaningful progress without compromising data security or misleading the customer about what has been validated?
+
+This hypothetical drill tests dependency management, parallel workstreams, stakeholder communication, security constraints, and delivery ownership.
