@@ -10,19 +10,19 @@ Date: 2026-12-08. Public status metadata only; personal responses, messages, fil
 - LinkedIn: https://www.linkedin.com/jobs/view/4478180566/
 - Location: remote, United States. Posted base: $225,000–$265,000.
 - Resume: approved Forward-Deployed AI Engineer V5 (Resume A), selected; master unchanged.
-- Status: Ready for review — resume upload verified by displayed filename; required verified fields entered. Duplicate-history confirmation and submission approval pending.
-- Application date: not submitted. Confirmation: none; submission not attempted.
-- Next action: confirm duplicate history and obtain approval of the completed application before submission.
-- Follow-up: none until submitted.
+- Status: Submitted — confirmed on official employer confirmation page.
+- Application date: 2026-12-08. Confirmation: official page states Honeycomb received the application.
+- Next action: await employer response; review status in 7–10 business days if no response.
+- Follow-up: review status in 7–10 business days if no response; no outreach scheduled.
 
 ### Reddit — Lead Forward Deployed Engineer (AI Enablement)
 
 - Official posting: https://job-boards.greenhouse.io/reddit/jobs/8301736
 - Location: remote, United States. Posted base: $194,600–$272,400.
 - Resume: Resume A selected.
-- Status: Needs candidate input — verified contact/company/work eligibility fields entered and Resume A upload verified. Previously supplied gender/ethnicity choices entered; privacy acknowledgments and unfamiliar demographic fields remain unanswered.
+- Status: Ready for approval — verified fields and Resume A upload complete; candidate-approved declines and privacy/data consent entered. No submission attempted.
 - Application date: not submitted. Confirmation: none; submission not attempted.
-- Next action: confirm duplicate history, resolve demographic choices, review privacy/data consent and obtain submission approval.
+- Next action: obtain explicit submission approval; confirm no prior application before proceeding.
 - Follow-up: none until submitted.
 
 ### Qualio — Data & AI Operations Director
@@ -41,7 +41,7 @@ Date: 2026-12-08. Public status metadata only; personal responses, messages, fil
 - Recent Focused and Other inboxes and job notifications reviewed. New status-related digital-design referral request is outside the approved resume evidence. Other recent messages included vendor/service outreach. No recruiter replies sent. No profile or settings changed.
 - Official forms are live. No candidate AI-use prohibition displayed in reviewed postings/forms; no claim of employer-wide blanket permission. No assessments or security checks attempted.
 - No prior records for these three employers found under Hossein/jobs; candidate duplicate-history confirmation remains pending.
-- Current batch: 0 submitted; Honeycomb ready for review pending duplicate-history confirmation; Reddit and Qualio need candidate input.
+- Current batch: 1 submitted and confirmed; Reddit ready for submission approval; Qualio needs candidate input.
 
 ## Interview preparation
 
@@ -57,3 +57,10 @@ Date: 2026-12-08. Public status metadata only; personal responses, messages, fil
 - Honeycomb: complete required fields ready for review; optional preferred name, pronouns, website and cover letter left blank. Current company correctly identifies independent collaborative research.
 - Reddit: same approved PDF uploaded; remaining unknown demographics and privacy/data-processing choices require explicit candidate input.
 - Qualio: supplied candidate text mixes factual context with hypothetical actions. Actual ownership and pricing experience clarification requested; no unverified achievements entered.
+
+## Submission and consent checkpoint — 2026-12-08
+
+- Honeycomb Staff AI Operations Lead (5449331008): candidate explicitly authorized submission; submitted once. Official /confirmation page states Honeycomb received the application. Private receipt retained outside Git.
+- Reddit Lead Forward Deployed Engineer (AI Enablement) (8301736): candidate directed declines for unanswered demographics and explicitly accepted candidate privacy and demographic processing consent. Choices entered and verified. Complete draft retained; not submitted.
+- Qualio: actual versus hypothetical work in supplied experience examples remains unresolved. No screening answers entered.
+- Total across both batches: six recorded submissions, comprising five employer-page-confirmed applications and one candidate-reported manual Guidewire submission. Reddit and Qualio are not included in that count. Earlier checkpoints are historical.
