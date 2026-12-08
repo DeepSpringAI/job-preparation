@@ -208,3 +208,23 @@ A research agent can read company documents and access an enterprise CRM through
 **Interview question:** How would you design the system so that the agent cannot be tricked by document content into performing unauthorized actions, even if the LLM itself follows the malicious instruction? Explain what should be enforced by the application or tool layer rather than relying on prompting alone.
 
 This hypothetical drill shifts from production resilience to security and governance. It tests trust boundaries, indirect prompt injection, least privilege, authorization, and safe tool execution. No real records or attack execution are involved.
+
+### Question 10 — Candidate answer and coaching
+
+**Candidate answer:** Do not give the LLM direct access to underlying enterprise data. Mediate access through APIs and ACLs using appropriately scoped credentials. Translate natural-language intent into structured operations and enforce access-control policies before executing them. Treat this application-level authorization mechanism as a guardrail.
+
+**Strengths:** Mediated access, scoped authorization, structured tool invocation, least privilege, and independent policy enforcement. Strong connection to configurable enterprise CRM architecture.
+
+**Critical gap:** Authorization to read data is not authorization to disclose or transfer it. An injected document could induce an agent to read records that the signed-in user legitimately has permission to see, then attempt to send them outside the organization. Enforce both resource access and action/egress policies, independently of the LLM. Do not give raw API credentials to the LLM; use a trusted executor with short-lived, scoped delegated credentials and server-side checks of principal, tenant, resource, action, and destination. Bind available tools and permitted operations to trusted user-authorized task context rather than letting an untrusted document or generated prompt grant new authority. Validate structured arguments; avoid unrestricted command execution or generic network egress. Restrict tool capabilities to read-only where possible, use destination allowlists and data loss prevention, and require explicit, informed approval bound to exact sensitive actions where policy permits; approval cannot override prohibited operations. Audit decisions and test attacks involving legitimately readable data, not just denied resources. Prompt separation and injection detection are defense-in-depth, not the security boundary.
+
+**Interview-ready answer:** I would treat the LLM as an untrusted reasoning component rather than a security authority. It would propose structured tool calls, and a trusted application layer would independently authorize those calls against the authenticated user's permissions and the task's allowed actions. Credentials would remain in the execution layer, and retrieved documents would be treated as untrusted data rather than instructions. I would enforce not only what the agent can read, but also what it can do with that information, including destination restrictions, data loss prevention, and approval requirements for permitted sensitive actions. That way, even if the LLM is manipulated by prompt injection, it cannot acquire additional privileges or perform actions outside the authorized scope.
+
+**Vocabulary:** Indirect prompt injection; least privilege; scoped credentials; trust boundary; policy enforcement point; action-level authorization; data exfiltration; data loss prevention (DLP); defense in depth; delegated authorization.
+
+### Question 11 — Permission-aware RAG and multi-tenant data isolation
+
+A shared enterprise RAG service ingests documents from multiple departments and customers into a vector database. Different users have different permissions, and permissions may change after ingestion. The LLM should receive only passages the authenticated user is currently authorized to see. Two documents may be semantically similar but have very different access restrictions.
+
+**Interview question:** How would you design ingestion, indexing, retrieval, and context construction to enforce user- and tenant-specific access controls? What happens when a user's permission to a document is revoked after it has already been indexed?
+
+This hypothetical drill focuses on permission-aware retrieval, tenant isolation, authorization freshness, cache invalidation, and context security. It is not a claim about the candidate's past implementation.
