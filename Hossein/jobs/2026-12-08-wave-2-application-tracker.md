@@ -17,11 +17,11 @@ Not started; Reviewing; Needs candidate input; Ready for approval; Submitted —
 
 | Priority | Company | Exact role | Location | Official posting | Resume | Status | Last checked | Next action |
 |---:|---|---|---|---|---|---|---|---|
-| 1 | Snowflake | Staff Forward Deployed Engineer, Frontier Engineering - Applied AI | Menlo Park; 25% customer onsite | [Ashby](https://jobs.ashbyhq.com/snowflake/33082967-4ade-4094-a267-9bb670c70ec7) | FDE V5 | Needs candidate input | 2026-12-08 | Waiting on phone, work auth/sponsorship, commute/relocation, recent employer, privacy + interview-work-product acknowledgments; Ashby form live; private FDE V5 PDF ready; reCAPTCHA may need candidate |
-| 2 | FloQast | Staff Applied AI Engineer | San Jose, hybrid | [Lever](https://jobs.lever.co/floqast/76d47550-8c56-429c-a4cc-8e2e000fc22b) | ML V5 | Needs candidate input | 2026-12-08 | Waiting on phone, work auth text, sponsorship, current company, salary-ack text, San Jose commute Yes; hCaptcha likely Manual/Live; AI honeypot expects first name if human; private ML V5 PDF ready |
-| 3 | Robinhood | Staff Machine Learning Engineer, AI Platform & Agentic Apps | Menlo Park, 3 days in office | [JR109259](https://boards.greenhouse.io/robinhood/jobs/8107212) | ML V5 | Needs candidate input | 2026-12-08 | Waiting on phone, work auth, sponsorship, used-Robinhood, relationships/outside-activity, government-official; prefer Menlo Park when authorized; private ML V5 PDF ready |
-| 4 | Upstart | Principal Engineer, LLM | US remote | [R-00507](https://careers.upstart.com/jobs?gh_jid=8397201) | ML V5 | Needs candidate input | 2026-12-08 | Waiting on phone, sponsorship, familiarity, how-heard; Remote location preference assumed from authorization unless overridden; required EEO veteran can Decline; private ML V5 PDF ready |
-| 5 | Rubrik | Staff AI Engineer, Enterprise Agentic Systems | Palo Alto | [11854](https://www.rubrik.com/company/careers/departments/job.8429777?gh_jid=8429777) | ML V5 | Needs candidate input | 2026-12-08 | Waiting on phone plus explicit OK to acknowledge privacy notice and type full name on NDA; resume optional on form but ML V5 PDF ready to upload |
+| 1 | Snowflake | Staff Forward Deployed Engineer, Frontier Engineering - Applied AI | Menlo Park; 25% customer onsite | [Ashby](https://jobs.ashbyhq.com/snowflake/33082967-4ade-4094-a267-9bb670c70ec7) | FDE V5 | Manual required | 2026-12-08 | Answers on file; Ashby reCAPTCHA needs Live/desktop; private FDE V5 PDF ready; submit once after captcha |
+| 2 | FloQast | Staff Applied AI Engineer | San Jose, hybrid | [Lever](https://jobs.lever.co/floqast/76d47550-8c56-429c-a4cc-8e2e000fc22b) | ML V5 | Manual required | 2026-12-08 | Answers on file; Lever hCaptcha + AI honeypot (first name) need Live/desktop; private ML V5 PDF ready; submit once after captcha |
+| 3 | Robinhood | Staff Machine Learning Engineer, AI Platform & Agentic Apps | Menlo Park, 3 days in office | [JR109259](https://boards.greenhouse.io/robinhood/jobs/8107212) | ML V5 | Manual required | 2026-12-08 | Form filled; Greenhouse emailed security code — enter code, complete captcha if shown, resubmit once; await confirmation page/email |
+| 4 | Upstart | Principal Engineer, LLM | US remote | [R-00507](https://careers.upstart.com/jobs?gh_jid=8397201) | ML V5 | Manual required | 2026-12-08 | Answers on file; careers.upstart.com apply form; private ML V5 PDF ready; complete/submit on Live if blocked in-agent |
+| 5 | Rubrik | Staff AI Engineer, Enterprise Agentic Systems | Palo Alto | [11854](https://www.rubrik.com/company/careers/departments/job.8429777?gh_jid=8429777) | ML V5 | Submitted — confirmed | 2026-12-08 | Confirmed on employer thank-you page and Greenhouse confirmation email; await recruiter response |
 | 6 | Okta | Principal Software Engineer, Applied AI | San Francisco | [P26074_3582332](https://www.okta.com/company/careers/opportunity/8282012?gh_jid=8282012) | ML V5 | Not started | 2026-12-08 | Apply to this req only; it is not the July 2026 forward-deployed req |
 | 7 | Snorkel AI | Senior/Staff Applied AI Engineer - Enterprise AI Solutions | San Francisco hybrid, or US remote | [703](https://job-boards.greenhouse.io/snorkelai/jobs/6204368004) | FDE V5 | Not started | 2026-12-08 | Apply with FDE V5; prefer San Francisco hybrid unless remote is required |
 | 8 | BILL | Staff Applied AI Engineer | US remote-first; San Jose office | [5000](https://www.bill.com/job?6265813004&gh_jid=6265813004) | ML V5 | Not started | 2026-12-08 | Apply with ML V5; ask which of the three pay bands applies |
@@ -72,10 +72,16 @@ Wave 1 submissions (Crucibl AI, Kastle, Brighterway, Invisible Technologies, Gui
 | 2026-12-08 | Upstart | Greenhouse questions reviewed | Required phone, current location (US/Canada), location preference, sponsorship, familiarity, how-heard, prior Upstart employment. Required EEO veteran field offers Decline. |
 | 2026-12-08 | Rubrik | Greenhouse questions reviewed | Required phone, privacy-notice Yes, NDA full-name agreement. Resume optional on schema but upload planned. EEO voluntary. |
 | 2026-12-08 | Top five | Pause — Needs candidate input | Phone and work-authorization/sponsorship answers are not in approved public materials; Wave 1 values were retained privately and are not available here. No application submitted. |
+| 2026-12-08 | Top five | Candidate answers received | Personal facts supplied in chat for form use only; not recorded in this public tracker. Preparation resumed. |
+| 2026-12-08 | Rubrik | Submitted — confirmed | Employer thank-you page stated application received; Greenhouse confirmation email received. ML V5 used. |
+| 2026-12-08 | Robinhood | Security code issued | Greenhouse emailed application security code after submit attempt; Live/desktop needed to enter code and resubmit once. |
+| 2026-12-08 | Snowflake, FloQast, Upstart | Manual / Live | Captcha or site form completion deferred to Live desktop while candidate controls the machine. |
 
 ## Execution checkpoint — 2026-12-08 (top five)
 
-- Confirmed submitted: 0. Ready for approval: 0. Needs candidate input: 5. Manual required: 0 (FloQast and Snowflake may become Manual if captchas cannot be completed in-agent). Closed: 0. Already applied: 0. Submission unverified: 0.
-- Hossein authorized applying to these five with best resume match; still paused where required personal facts are missing or agreements/captchas need him.
-- Private PDFs (not in git): FDE V5 and ML V5, two pages each, text-extract verified against approved Markdown.
-- Next action: obtain the candidate question answers, then fill verified fields, stop only if new unsure items remain, submit roles that are fully covered, and record confirmation evidence type.
+- Confirmed submitted: 1 (Rubrik). Manual required / Live: 4 (Snowflake, FloQast, Robinhood, Upstart). Needs candidate input: 0. Closed: 0. Submission unverified: 0.
+- Rubrik evidence types: confirmation page + confirmation email (no private receipt stored in repo).
+- Robinhood: verified answers filled earlier; Greenhouse security-code email issued; resubmit after code entry on Live.
+- Snowflake / FloQast: private PDFs ready; captchas require Live.
+- Upstart: answers mapped; careers apply form to finish on Live if in-agent submit remains blocked.
+- Next action: complete the four Live submissions; verify each confirmation page/email; update this tracker; no duplicate submits.
