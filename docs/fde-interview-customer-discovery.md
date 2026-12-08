@@ -248,3 +248,25 @@ The research assistant currently operates in read-only mode. The customer now wa
 **Interview question:** How would you design the write-back workflow so that it is safe, does not apply changes twice, can recover from partial failures, and makes it clear to the user which changes succeeded? Explain your approach before discussing code.
 
 This hypothetical drill moves from read authorization to practical engineering of state-changing operations, execution reliability, and correctness. No specific CRM API or transactional guarantee is assumed.
+
+### Question 12 — Candidate answer and coaching
+
+**Candidate answer:** Maintain persistent state for each request, including completion and intermediate execution status. Use a durable workflow orchestration system such as Temporal. A scheduled recovery process could revisit stuck operations, diagnose problems, retry where appropriate, and report unresolved errors for human intervention.
+
+**Strengths:** Durable execution, persistent workflow state, recovery/reconciliation, failure handling, and human escalation. Correctly separates long-running execution from individual request/process lifetimes.
+
+**Critical gap:** A timeout is an ambiguous outcome, not proof of failure. The remote CRM might have committed a write before its response was lost. Durable workflow state does not itself guarantee exactly-once external side effects. Blind retries could repeat downstream notifications, audit events, or business operations. Temporal records workflow progress and supports automatic Activity retries; a separate cron process is not necessary for ordinary recovery. Activities may execute more than once, so make state-changing operations idempotent. See https://docs.temporal.io/activity-definition and https://docs.temporal.io/encyclopedia/retry-policies.
+
+**Recommended design:** Persist a per-operation identifier, authorized intended change, and status (pending, in progress, succeeded, retryable failure, permanent failure, or unknown/reconciliation required). Give each logical update a stable idempotency key, reused across retries and enforced by the CRM or a transactional destination-side mechanism. Retry confirmed transient failures with bounded retry policies; escalate permanent failures. For ambiguous outcomes, query authoritative operation status or reconcile against CRM state before retrying; a matching field value confirms the desired current state, not necessarily that this specific operation executed or that downstream effects occurred once. If safe idempotent retry or reliable reconciliation is unavailable, do not blindly replay; leave the outcome unresolved and escalate. Use conditional writes/version checks when concurrent edits matter, recheck permissions at execution, and report per-record statuses. Verify or resolve ambiguous outcomes before marking them completed. Never claim an all-or-nothing batch transaction unless the CRM supports it. A scheduled reconciliation sweep may complement the durable workflow for exceptional cases.
+
+**Interview-ready answer:** I would use durable workflow orchestration to persist the execution state of each CRM update. A workflow engine such as Temporal can resume interrupted execution and manage retries. However, a timed-out request may already have succeeded, so I would design each write as an idempotent operation using a stable operation identifier that the destination enforces. For uncertain outcomes, I would reconcile against the CRM before deciding whether to retry. I would distinguish transient from permanent failures, use bounded retries, and escalate unresolved cases. Finally, I would provide a per-record execution report so the user knows exactly which changes are confirmed, failed, or still uncertain.
+
+**Vocabulary:** Durable execution; idempotency; idempotency key; ambiguous execution outcome; reconciliation; retryable versus non-retryable failure; optimistic concurrency control; partial failure; at-least-once execution.
+
+### Question 13 — Concurrent updates and practical implementation
+
+The agent reads a CRM record whose investment stage is Screening. It plans to change that stage to Due Diligence. Before the write executes, a human analyst changes the record to Rejected. The agent's queued job still holds the original proposed update.
+
+**Interview question:** How would you prevent the agent from silently overwriting the analyst's more recent decision? Describe the data you would capture when planning the update, the conditions you would check when executing it, and how the workflow would respond to a conflict. Explain in plain language or pseudocode; full implementation is not required.
+
+This hypothetical follow-up tests concurrent state changes, stale plans, conditional updates, and translating architecture into implementation logic. No particular CRM API guarantee is assumed.
