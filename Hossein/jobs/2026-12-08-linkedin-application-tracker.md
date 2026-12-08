@@ -20,28 +20,28 @@ Date: 2026-12-08. Public status metadata only; personal responses, messages, fil
 - Official posting: https://job-boards.greenhouse.io/reddit/jobs/8301736
 - Location: remote, United States. Posted base: $194,600–$272,400.
 - Resume: Resume A selected.
-- Status: Ready for approval — verified fields and Resume A upload complete; candidate-approved declines and privacy/data consent entered. No submission attempted.
-- Application date: not submitted. Confirmation: none; submission not attempted.
-- Next action: obtain explicit submission approval; confirm no prior application before proceeding.
-- Follow-up: none until submitted.
+- Status: Submitted — confirmed on official employer page; candidate completed submission manually.
+- Application date: 2026-12-08. Confirmation: official employer page states application received.
+- Next action: await employer response; do not resubmit.
+- Follow-up: review status in 7–10 business days if no response; no outreach scheduled.
 
 ### Qualio — Data & AI Operations Director
 
 - Official posting: https://job-boards.greenhouse.io/qualio/jobs/8206882003
 - Location: North America, remote. Salary not disclosed on reviewed posting.
 - Resume: approved Resume A uploaded; expected filename verified.
-- Status: Ready for candidate review — verified fields, approved PDF and three screening answers entered. Required consent and submission approval pending.
-- Application date: not submitted. Confirmation: none; submission not attempted.
-- Next action: review privately saved screening answers; confirm duplicate history and data-use consent; approve submission.
-- Follow-up: none until submitted.
+- Status: Submitted — confirmed on official employer confirmation page.
+- Application date: 2026-12-08. Confirmation: official employer page states application received.
+- Next action: await employer response; do not resubmit.
+- Follow-up: review status in 7–10 business days if no response; no outreach scheduled.
 
 ## Review scope and evidence
 
 - User confirmed automated LinkedIn recommendations are the intended source. This is the first batch, not an exhaustive review of all suggested jobs.
 - Recent Focused and Other inboxes and job notifications reviewed. New status-related digital-design referral request is outside the approved resume evidence. Other recent messages included vendor/service outreach. No recruiter replies sent. No profile or settings changed.
 - Official forms are live. No candidate AI-use prohibition displayed in reviewed postings/forms; no claim of employer-wide blanket permission. No assessments or security checks attempted.
-- No prior records for these three employers found under Hossein/jobs; candidate duplicate-history confirmation remains pending.
-- Current batch: 1 submitted and confirmed; Reddit awaits submission approval; Qualio awaits answer review, consent and submission approval.
+- No earlier application records for these three requisitions were found under Hossein/jobs. Honeycomb and Qualio were submitted once with explicit candidate authorization; Reddit was submitted manually and not retried by the agent.
+- Current batch: 3 submitted and confirmed; no pending approvals or application inputs.
 
 ## Interview preparation
 
@@ -70,3 +70,12 @@ Date: 2026-12-08. Public status metadata only; personal responses, messages, fil
 - Candidate clarified actual versus proposed experience. Three screening answers now distinguish hands-on technical contributions from proposed broader approaches. Full answers and contact information kept privately outside Git.
 - Qualio verified fields entered; approved Resume A upload confirmed. Required data-use consent remains unanswered pending candidate confirmation; no submission attempted.
 - Reddit complete draft remains unsubmitted pending explicit submission approval. Prior confirmed Honeycomb submission unchanged.
+
+## Completed first recommendation batch — 2026-12-08
+
+- Qualio Data & AI Operations Director (8206882003): candidate explicitly consented to the stated data use and approved submission of the reviewed application. Consent entered; submitted once. Official /confirmation page states the application has been received.
+- Reddit Lead Forward Deployed Engineer (AI Enablement) (8301736): candidate reports submitting manually. The existing browser tab independently displayed the official /confirmation page and application-received message. Status upgraded to Submitted — confirmed. No agent submission or retry performed.
+- Honeycomb Staff AI Operations Lead (5449331008): prior confirmed submission unchanged.
+- Private receipts kept outside the repository. Earlier checkpoints are historical.
+- Total across both batches: eight recorded submissions — seven independently confirmed on employer pages, plus candidate-reported manual Guidewire submission. Ready for approval: 0. Awaiting input: 0. Blocked: 0. Closed: 0. Agent submissions with an uncertain outcome: 0.
+- Next action: await employer responses; review status in 7–10 business days where no response arrives. No automatic outreach or reminders created.
