@@ -29,10 +29,10 @@ Date: 2026-12-08. Public status metadata only; personal responses, messages, fil
 
 - Official posting: https://job-boards.greenhouse.io/qualio/jobs/8206882003
 - Location: North America, remote. Salary not disclosed on reviewed posting.
-- Resume: Resume A proposed, subject to screening-answer fit.
-- Status: Needs candidate input — live official form reviewed read-only; no fields entered or file uploaded.
+- Resume: approved Resume A uploaded; expected filename verified.
+- Status: Ready for candidate review — verified fields, approved PDF and three screening answers entered. Required consent and submission approval pending.
 - Application date: not submitted. Confirmation: none; submission not attempted.
-- Next action: obtain genuine core-data ownership and pricing/billing examples, confirm duplicate history; review consent and completed application before approval.
+- Next action: review privately saved screening answers; confirm duplicate history and data-use consent; approve submission.
 - Follow-up: none until submitted.
 
 ## Review scope and evidence
@@ -41,7 +41,7 @@ Date: 2026-12-08. Public status metadata only; personal responses, messages, fil
 - Recent Focused and Other inboxes and job notifications reviewed. New status-related digital-design referral request is outside the approved resume evidence. Other recent messages included vendor/service outreach. No recruiter replies sent. No profile or settings changed.
 - Official forms are live. No candidate AI-use prohibition displayed in reviewed postings/forms; no claim of employer-wide blanket permission. No assessments or security checks attempted.
 - No prior records for these three employers found under Hossein/jobs; candidate duplicate-history confirmation remains pending.
-- Current batch: 1 submitted and confirmed; Reddit ready for submission approval; Qualio needs candidate input.
+- Current batch: 1 submitted and confirmed; Reddit awaits submission approval; Qualio awaits answer review, consent and submission approval.
 
 ## Interview preparation
 
@@ -64,3 +64,9 @@ Date: 2026-12-08. Public status metadata only; personal responses, messages, fil
 - Reddit Lead Forward Deployed Engineer (AI Enablement) (8301736): candidate directed declines for unanswered demographics and explicitly accepted candidate privacy and demographic processing consent. Choices entered and verified. Complete draft retained; not submitted.
 - Qualio: actual versus hypothetical work in supplied experience examples remains unresolved. No screening answers entered.
 - Total across both batches: six recorded submissions, comprising five employer-page-confirmed applications and one candidate-reported manual Guidewire submission. Reddit and Qualio are not included in that count. Earlier checkpoints are historical.
+
+## Qualio preparation checkpoint — 2026-12-08
+
+- Candidate clarified actual versus proposed experience. Three screening answers now distinguish hands-on technical contributions from proposed broader approaches. Full answers and contact information kept privately outside Git.
+- Qualio verified fields entered; approved Resume A upload confirmed. Required data-use consent remains unanswered pending candidate confirmation; no submission attempted.
+- Reddit complete draft remains unsubmitted pending explicit submission approval. Prior confirmed Honeycomb submission unchanged.
