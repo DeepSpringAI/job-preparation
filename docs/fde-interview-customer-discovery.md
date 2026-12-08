@@ -228,3 +228,23 @@ A shared enterprise RAG service ingests documents from multiple departments and 
 **Interview question:** How would you design ingestion, indexing, retrieval, and context construction to enforce user- and tenant-specific access controls? What happens when a user's permission to a document is revoked after it has already been indexed?
 
 This hypothetical drill focuses on permission-aware retrieval, tenant isolation, authorization freshness, cache invalidation, and context security. It is not a claim about the candidate's past implementation.
+
+### Question 11 — Candidate answer and coaching
+
+**Candidate answer:** Attach document metadata to each embedding and use it in a trusted policy enforcement layer. Separate semantic similarity from authorization. Only allow document access after the user's permissions have been checked. Once permission is revoked, the policy enforcement layer denies access.
+
+**Strengths:** Metadata enrichment, separation of relevance and authorization, dynamic access control, permission-aware context construction. Permission changes need not require re-embedding unchanged document content.
+
+**Improvements:** Preserve trusted tenant ID, source document ID, chunk ID, classification, and access-policy reference or ACL metadata on each chunk. Derive tenant identity and user identity from authenticated server-side context, enforce tenant isolation, and prefilter vector search where possible to improve authorized retrieval recall and reduce exposure. Treat indexed ACL metadata as a potentially stale optimization, not the source of truth. Recheck current authorization and document status against an authoritative policy source before fetching/releasing content to rerankers or LLMs. Fail closed when required authorization cannot be verified. Propagate revocations via permission-change events, invalidate affected retrieval/answer caches, and reauthorize or exclude previously stored document context from future model turns; already disclosed content cannot be retroactively recalled. Define revocation consistency and handle in-flight requests explicitly. Apply checks to citations, titles, logs, and downstream tools as appropriate; test cross-tenant isolation, stale ACLs and revocation. Keep embeddings and vector index access within trusted service boundaries.
+
+**Interview-ready answer:** I would separate semantic retrieval from authorization. During ingestion, I would attach the tenant identity, source document identity, and access-policy metadata to each chunk. At query time, I would use the authenticated user's current identity and permissions to restrict vector search, then independently verify each candidate against the authoritative authorization service before adding its content to the LLM context. If a user's permissions are revoked, the authorization check should deny access even if the document remains indexed. I would also propagate permission changes to index metadata and invalidate affected caches and stored context. This allows us to enforce permissions without regenerating embeddings whenever access changes.
+
+**Vocabulary:** Permission-aware retrieval; security trimming; policy enforcement point (PEP); authoritative permission source; authorization freshness; tenant isolation; cache invalidation; fail closed.
+
+### Question 12 — Safe CRM write-back and execution correctness
+
+The research assistant currently operates in read-only mode. The customer now wants it to update CRM records automatically after analyzing company documents. A user asks it to update investment-stage fields for 100 companies. Some API calls succeed, others time out, and for a timed-out call you cannot immediately determine whether the CRM actually applied the change.
+
+**Interview question:** How would you design the write-back workflow so that it is safe, does not apply changes twice, can recover from partial failures, and makes it clear to the user which changes succeeded? Explain your approach before discussing code.
+
+This hypothetical drill moves from read authorization to practical engineering of state-changing operations, execution reliability, and correctness. No specific CRM API or transactional guarantee is assumed.
