@@ -17,10 +17,10 @@ Not started; Reviewing; Needs candidate input; Ready for approval; Submitted —
 
 | Priority | Company | Exact role | Location | Official posting | Resume | Status | Last checked | Next action |
 |---:|---|---|---|---|---|---|---|---|
-| 1 | Snowflake | Staff Forward Deployed Engineer, Frontier Engineering - Applied AI | Menlo Park; 25% customer onsite | [Ashby](https://jobs.ashbyhq.com/snowflake/33082967-4ade-4094-a267-9bb670c70ec7) | FDE V5 | Manual required | 2026-12-08 | Answers on file; Ashby reCAPTCHA needs Live/desktop; private FDE V5 PDF ready; submit once after captcha |
-| 2 | FloQast | Staff Applied AI Engineer | San Jose, hybrid | [Lever](https://jobs.lever.co/floqast/76d47550-8c56-429c-a4cc-8e2e000fc22b) | ML V5 | Manual required | 2026-12-08 | Answers on file; Lever hCaptcha + AI honeypot (first name) need Live/desktop; private ML V5 PDF ready; submit once after captcha |
-| 3 | Robinhood | Staff Machine Learning Engineer, AI Platform & Agentic Apps | Menlo Park, 3 days in office | [JR109259](https://boards.greenhouse.io/robinhood/jobs/8107212) | ML V5 | Manual required | 2026-12-08 | Form filled; Greenhouse emailed security code — enter code, complete captcha if shown, resubmit once; await confirmation page/email |
-| 4 | Upstart | Principal Engineer, LLM | US remote | [R-00507](https://careers.upstart.com/jobs?gh_jid=8397201) | ML V5 | Manual required | 2026-12-08 | Answers on file; careers.upstart.com apply form; private ML V5 PDF ready; complete/submit on Live if blocked in-agent |
+| 1 | Snowflake | Staff Forward Deployed Engineer, Frontier Engineering - Applied AI | Menlo Park; 25% customer onsite | [Ashby](https://jobs.ashbyhq.com/snowflake/33082967-4ade-4094-a267-9bb670c70ec7) | FDE V5 | Submitted — confirmed | 2026-12-08 | Application date 2026-12-08; employer Success page confirmed receipt after one submission; FDE V5 attachment verified; await recruiter response |
+| 2 | FloQast | Staff Applied AI Engineer | San Jose, hybrid | [Lever](https://jobs.lever.co/floqast/76d47550-8c56-429c-a4cc-8e2e000fc22b) | ML V5 | Submitted — confirmed | 2026-12-08 | Application date 2026-12-08; ML V5 attachment verified; submitted once after candidate acknowledgment; employer thank-you page confirmed receipt; await recruiter response |
+| 3 | Robinhood | Staff Machine Learning Engineer, AI Platform & Agentic Apps | Menlo Park, 3 days in office | [JR109259](https://boards.greenhouse.io/robinhood/jobs/8107212) | ML V5 | Submitted — confirmed | 2026-12-08 | Application date 2026-12-08; exact-role confirmation email independently verified; resume attachment not independently verifiable from receipt; do not resubmit |
+| 4 | Upstart | Principal Engineer, LLM | US remote | [R-00507](https://careers.upstart.com/jobs?gh_jid=8397201) | ML V5 | Submitted — confirmed | 2026-12-08 | Application date 2026-12-08; ML V5 attachment verified in Chrome; submitted once; employer thank-you message confirmed receipt; await recruiter response |
 | 5 | Rubrik | Staff AI Engineer, Enterprise Agentic Systems | Palo Alto | [11854](https://www.rubrik.com/company/careers/departments/job.8429777?gh_jid=8429777) | ML V5 | Submitted — confirmed | 2026-12-08 | Confirmed on employer thank-you page and Greenhouse confirmation email; await recruiter response |
 | 6 | Okta | Principal Software Engineer, Applied AI | San Francisco | [P26074_3582332](https://www.okta.com/company/careers/opportunity/8282012?gh_jid=8282012) | ML V5 | Not started | 2026-12-08 | Apply to this req only; it is not the July 2026 forward-deployed req |
 | 7 | Snorkel AI | Senior/Staff Applied AI Engineer - Enterprise AI Solutions | San Francisco hybrid, or US remote | [703](https://job-boards.greenhouse.io/snorkelai/jobs/6204368004) | FDE V5 | Not started | 2026-12-08 | Apply with FDE V5; prefer San Francisco hybrid unless remote is required |
@@ -77,11 +77,28 @@ Wave 1 submissions (Crucibl AI, Kastle, Brighterway, Invisible Technologies, Gui
 | 2026-12-08 | Robinhood | Security code issued | Greenhouse emailed application security code after submit attempt; Live/desktop needed to enter code and resubmit once. |
 | 2026-12-08 | Snowflake, FloQast, Upstart | Manual / Live | Captcha or site form completion deferred to Live desktop while candidate controls the machine. |
 
+## Earlier execution checkpoint — 2026-12-08 (superseded)
+
+At the application-preparation checkpoint recorded in PR #2, Rubrik was confirmed submitted and Snowflake, FloQast, Robinhood, and Upstart required manual completion. Candidate input was no longer outstanding. The subsequent confirmed submissions below supersede that checkpoint; do not resubmit any of the five.
+
 ## Execution checkpoint — 2026-12-08 (top five)
 
-- Confirmed submitted: 1 (Rubrik). Manual required / Live: 4 (Snowflake, FloQast, Robinhood, Upstart). Needs candidate input: 0. Closed: 0. Submission unverified: 0.
-- Rubrik evidence types: confirmation page + confirmation email (no private receipt stored in repo).
-- Robinhood: verified answers filled earlier; Greenhouse security-code email issued; resubmit after code entry on Live.
-- Snowflake / FloQast: private PDFs ready; captchas require Live.
-- Upstart: answers mapped; careers apply form to finish on Live if in-agent submit remains blocked.
-- Next action: complete the four Live submissions; verify each confirmation page/email; update this tracker; no duplicate submits.
+- Confirmed submitted: 5 (Snowflake, FloQast, Robinhood, Rubrik, Upstart). Manual / incomplete: 0.
+- Snowflake: FDE V5 attachment and all required fields checked; candidate personally completed acknowledgments; submitted once; employer Success page confirmed receipt. Application date: 2026-12-08.
+- Robinhood: exact-role employer confirmation email independently verified. Application date: 2026-12-08. Receipt does not identify uploaded resume; attachment remains independently unverified. No duplicate submission.
+- Rubrik: prior employer page and email confirmation retained; no new submission.
+- FloQast: draft filled and ML V5 upload confirmed successful; candidate personally completed AI CAPTCHA. Published recruiting policy permits AI help with truthful application materials. Candidate confirmed salary acknowledgment; submitted once and employer thank-you page displayed Application submitted. Application date: 2026-12-08.
+- Upstart: ML V5 attachment verified through native Chrome resume control; required fields audited; submitted once and employer displayed Thank you for applying. Application date: 2026-12-08. Earlier upload failure is resolved.
+- Next action: await recruiter responses; do not submit duplicates. Keep personal answers and receipts outside the public repository.
+
+## Recovery audit — 2026-12-08
+
+- Robinhood: independently read employer email confirming receipt for Staff Machine Learning Engineer, AI Platform & Agentic Apps. No attachment evidence included. No resubmission attempted.
+- Snowflake: independently verified FDE V5 filename, required responses, and candidate-completed acknowledgments. Clicked Submit once; employer displayed “Success” and confirmed the application was successfully submitted.
+- Earlier recovery checkpoint (superseded by the confirmations below): Upstart and FloQast were still unsubmitted; no confirmation evidence had been found in the authorized mailbox search.
+
+- FloQast: published recruiting AI-use policy read; factual form fields completed from approved materials and candidate confirmations; ML V5 PDF attachment displayed Success. Candidate-entered security field preserved. At that intermediate checkpoint, no submission had been attempted; salary-range acknowledgment was pending (resolved below).
+
+- FloQast: candidate confirmed salary-range acknowledgment. Final required-field and ML V5 attachment audit passed; submitted once. Official Lever thank-you page displayed “Application submitted!” for Staff Applied AI Engineer. Status: Submitted — confirmed, 2026-12-08.
+
+- Upstart: ML V5 PDF filename verified in native Chrome resume control despite browser DOM observation not exposing the file. Required fields completed from confirmed facts; submit clicked once. Employer replaced application form with “Thank you for applying!” confirming receipt for Principal Engineer, LLM (R-00507). Status: Submitted — confirmed, 2026-12-08.

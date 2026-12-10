@@ -33,3 +33,30 @@ What makes me a strong fit for AI Architect roles is that I understand the full 
 At Intapp, I worked on natural-language interfaces over customized enterprise schemas, secure translation of user intent into API calls, information extraction, narrative generation, and production patterns for validation and governance.
 
 My role was impacted by restructuring, so I’m now focusing on roles that are more directly aligned with where I want to grow: AI architecture, enterprise GenAI, context engineering, RAG, and production AI systems.
+
+---
+
+## Standard Application Details (use for every application form)
+
+Provided by Hossein on 2026-12-09. Use these directly; do not re-ask.
+
+- **Name:** Hossein Akhlaghpour
+- **Email:** hossein.akhlaghpour@gmail.com
+- **Phone:** (650) 477-4424
+- **Address:** 908 Anita Avenue, Belmont, CA 94002, United States
+- **LinkedIn:** https://www.linkedin.com/in/hosseinakhlaghpour/
+- **Work authorization:** US citizen; authorized to work in the US
+- **Visa sponsorship:** Not required, now or in the future
+- **Salary expectation:** $220K minimum target, negotiable (looking for more than this; not a strict floor)
+- **Relocation:** Not open to relocating
+- **Work arrangement:** Hybrid OK; on-site OK anywhere in the Bay Area from San Francisco to San Jose
+- **Travel:** 10–30% OK
+- **Start date / notice:** Available immediately; no notice period
+- **Veteran status:** Not a veteran
+- **Disability:** No disability
+- **Race / ethnicity:** White
+- **Gender:** Not provided (decline to self-identify unless updated)
+- **Consents:** Approved to accept standard privacy policies, accuracy declarations, data-processing terms, and background checks
+- **Applicant accounts:** Approved to create accounts on Workday, Greenhouse, and other ATS portals with hossein.akhlaghpour@gmail.com (a Greenhouse account likely already exists)
+- **Previously employed:** Intapp (yes); otherwise no unless noted
+- **Do not apply:** Intapp, Kastle, Eli Lilly, plus the deferred list and Intel

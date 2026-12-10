@@ -87,3 +87,7 @@ See [Codex execution prompt](2026-12-07-wave-1-codex-application-prompt.md).
 - Approved Resume B was provided as an unchanged-wording PDF for manual use; the actual uploaded document was not independently verified.
 - Current totals: five submissions recorded, comprising four employer-page-confirmed submissions and one candidate-reported manual submission. Ready for approval: 0. Awaiting application input: 0. Manual applications still to complete: 0. Closed: 0. Blocked: 0. No agent submission with an uncertain outcome.
 - Next action: await employer response; review status after 7–10 business days if no response. Candidate may provide confirmation evidence privately for later verification; do not submit again. All earlier checkpoints are historical.
+
+## Subsequent applications
+
+See [2026-12-08 LinkedIn recommendations tracker](2026-12-08-linkedin-application-tracker.md) for the next batch; the five Wave 1 records above are unchanged.
