@@ -11,7 +11,7 @@ Full notes are in [2026-12-08-wave-2-linkedin-job-search.md](2026-12-08-wave-2-l
 
 ## Status vocabulary
 
-Not started; Reviewing; Needs candidate input; Ready for approval; Submitted — confirmed; Submitted — candidate reported; Submission unverified; Manual required; Blocked; Closed; Already applied; Recruiter response; Interview scheduled; Rejected; Offer; Withdrawn.
+Not started; Reviewing; Needs candidate input; Ready for approval; Submitted; Submitted — confirmed; Submitted — candidate reported; Submission unverified; Manual required; Blocked; Closed; Not submitted; Already applied; Recruiter response; Interview scheduled; Rejected; Offer; Withdrawn.
 
 ## Apply next
 
@@ -25,7 +25,7 @@ Not started; Reviewing; Needs candidate input; Ready for approval; Submitted —
 | 6 | Okta | Principal Software Engineer, Applied AI | San Francisco | [P26074_3582332](https://www.okta.com/company/careers/opportunity/8282012?gh_jid=8282012) | ML V5 | Not started | 2026-12-08 | Apply to this req only; it is not the July 2026 forward-deployed req |
 | 7 | Snorkel AI | Senior/Staff Applied AI Engineer - Enterprise AI Solutions | San Francisco hybrid, or US remote | [703](https://job-boards.greenhouse.io/snorkelai/jobs/6204368004) | FDE V5 | Not started | 2026-12-08 | Apply with FDE V5; prefer San Francisco hybrid unless remote is required |
 | 8 | BILL | Staff Applied AI Engineer | US remote-first; San Jose office | [5000](https://www.bill.com/job?6265813004&gh_jid=6265813004) | ML V5 | Not started | 2026-12-08 | Apply with ML V5; ask which of the three pay bands applies |
-| 9 | Gusto | Staff Software Engineer, ML Platform | San Francisco hybrid, 2–3 days | [J-018092](https://job-boards.greenhouse.io/gusto/jobs/8257983) | ML V5 | Not started | 2026-12-08 | Apply with ML V5 for the San Francisco location |
+| 9 | Gusto | Staff Software Engineer, ML Platform | San Francisco hybrid, 2–3 days | [J-018092](https://job-boards.greenhouse.io/gusto/jobs/8257983) | ML V5 | Submitted | 2026-12-10 | Application date 2026-12-10. |
 | 10 | Block | Senior Machine Learning Engineer, Platform | Bay Area, remote-open | [R0007292](https://block.xyz/careers/jobs/5481625008?gh_jid=5481625008) | ML V5 | Not started | 2026-12-08 | Apply with ML V5; confirm the salary zone for the chosen location |
 
 ## Backup
@@ -37,12 +37,12 @@ Not started; Reviewing; Needs candidate input; Ready for approval; Submitted —
 | 13 | Snowflake | Senior Forward Deployed Engineer - AI/ML | Menlo Park or New York | [Ashby](https://jobs.ashbyhq.com/snowflake/2cdae7d2-7886-4739-b9fe-3b3565ba65d1) | FDE V5 | Not started | 2026-12-08 | Do not pair with the Staff Snowflake req unless a recruiter asks |
 | 14 | Zscaler | Senior Staff AI Engineer | Santa Clara, hybrid | [261009_B38431](https://job-boards.greenhouse.io/zscaler/jobs/5278553007) | ML V5 | Not started | 2026-12-08 | Apply only if the $225,000 base ceiling is acceptable |
 | 15 | Stripe | Staff Engineer, ML Platform | San Francisco, Seattle, or New York City | [Greenhouse 7939868](https://stripe.com/jobs/search?gh_jid=7939868) | ML V5 | Not started | 2026-12-08 | Read the full posting for ML-specific requirements; salary was not on the payload |
-| 16 | Hebbia | Forward Deployed Engineer | San Francisco or New York, on site | [Ashby](https://jobs.ashbyhq.com/hebbia-ai/b35852eb-97ac-491a-b375-91fd13d0b7b3) | FDE V5 | Not started | 2026-12-08 | Apply only if five days on site is acceptable; Ashby publish date is 2026-03-30 |
+| 16 | Hebbia | Forward Deployed Engineer | San Francisco or New York, on site | [Ashby](https://jobs.ashbyhq.com/hebbia-ai/b35852eb-97ac-491a-b375-91fd13d0b7b3) | FDE V5 | Submitted | 2026-12-10 | Application date 2026-12-10. |
 | 17 | Glean | Founding Forward Deployed Engineer | Mountain View, hybrid, 25–50% travel | [848](https://job-boards.greenhouse.io/gleanwork/jobs/4651990005) | FDE V5 | Not started | 2026-12-08 | Apply with FDE V5 if the travel is acceptable; first published 2026-01-21 |
 | 18 | Anyscale | Forward Deployed Engineer - AI/ML Platforms | San Francisco | [Ashby](https://jobs.ashbyhq.com/anyscale/503a08c2-80b1-4968-8dcf-06380453bcdb) | ML V5 | Not started | 2026-12-08 | Apply with ML V5 if a Kubernetes platform loop is the goal |
-| 19 | Checkr | Senior Machine Learning Engineer | San Francisco | [R4172](https://job-boards.greenhouse.io/checkr/jobs/8457902) | ML V5 | Not started | 2026-12-08 | Optional senior document-AI application; level on the posting is P3 |
-| 20 | Casca | Forward Deployed Engineer | San Francisco, on site | [Ashby](https://jobs.ashbyhq.com/casca/577560f5-e509-4ffe-9ff0-cbf71b64e954) | FDE V5 | Not started | 2026-12-08 | Dec 7 shortlist, still open; apply with FDE V5 after or instead of a new-company seat |
-| 21 | Sycamore | Forward Deployed Engineer | Bay Area or New York, hybrid | [Ashby](https://jobs.ashbyhq.com/sycamore/c9c640e7-3f20-46a0-9eae-6e235658857a) | FDE V5 | Not started | 2026-12-08 | Dec 7 shortlist, still open; posting documents coding, system design, a 6–8 hour work trial, and a presentation |
+| 19 | Checkr | Senior Machine Learning Engineer | San Francisco | [R4172](https://job-boards.greenhouse.io/checkr/jobs/8457902) | ML V5 | Submitted | 2026-12-10 | Application date 2026-12-10. |
+| 20 | Casca | Forward Deployed Engineer | San Francisco, on site | [Ashby](https://jobs.ashbyhq.com/casca/577560f5-e509-4ffe-9ff0-cbf71b64e954) | FDE V5 | Submitted | 2026-12-10 | Application date 2026-12-10. |
+| 21 | Sycamore | Forward Deployed Engineer | Bay Area or New York, hybrid | [Ashby](https://jobs.ashbyhq.com/sycamore/c9c640e7-3f20-46a0-9eae-6e235658857a) | FDE V5 | Not submitted – needs GitHub URL | 2026-12-10 | Not submitted. Needs GitHub URL. |
 | 22 | DiDi | Staff/Principal AI Transformation Engineer | San Jose | [Greenhouse 8348495](https://job-boards.greenhouse.io/didi/jobs/8348495) | ML V5 | Not started | 2026-12-08 | Dec 7 shortlist, still open; re-read the full JD before applying |
 | 23 | MongoDB | Senior Forward Deployment Engineer | US remote, or San Francisco or Palo Alto office | [Greenhouse 8304146](https://www.mongodb.com/careers/job/?gh_jid=8304146) | FDE V5 | Not started | 2026-12-08 | Apply with FDE V5 if database-migration work mixed with generative AI is acceptable |
 
@@ -52,9 +52,19 @@ Not started; Reviewing; Needs candidate input; Ready for approval; Submitted —
 |---:|---|---|---|---|---|---|---|---|
 | 24 | DoorDash | Principal Engineer AI/ML Platform | San Francisco or Sunnyvale | [2026.10993](https://job-boards.greenhouse.io/doordashusa/jobs/8417670) | ML V5 | Not started | 2026-12-08 | Stretch only; posting asks for large-scale training, inference, and fine-tuning |
 | 25 | Pure Storage | Principal Sofware Engineer, Applied AI | Santa Clara, on site | [19305](https://job-boards.greenhouse.io/purestorage/jobs/8357686) | ML V5 | Not started | 2026-12-08 | Skip unless storage and Kubernetes infrastructure is a deliberate target; title spelling is the employer’s |
-| 26 | Iterable | Senior Machine Learning Engineer, Agentic Evals and Self-Improvement (Nova) | US remote, or San Francisco | [Ashby](https://jobs.ashbyhq.com/iterable/ce6e144e-ce82-43ec-b2e8-a2c5f9b57766) | ML V5 | Not started | 2026-12-08 | Apply with ML V5 only if the $250,000 ceiling is acceptable |
-| 27 | Salient | AI Deployment Lead | San Francisco, on site four days | [Ashby](https://jobs.ashbyhq.com/salient/f13c8d8f-29db-4ee1-a175-bd6c5ea87684) | FDE V5 | Not started | 2026-12-08 | Skip unless a post-sales fintech seat is intentional; published 2026-07-10 |
+| 26 | Iterable | Senior Machine Learning Engineer, Agentic Evals and Self-Improvement (Nova) | US remote, or San Francisco | [Ashby](https://jobs.ashbyhq.com/iterable/ce6e144e-ce82-43ec-b2e8-a2c5f9b57766) | ML V5 | Submitted | 2026-12-10 | Application date 2026-12-10. |
+| 27 | Salient | AI Deployment Lead | San Francisco, on site four days | [Ashby](https://jobs.ashbyhq.com/salient/f13c8d8f-29db-4ee1-a175-bd6c5ea87684) | FDE V5 | Submitted | 2026-12-09 | Application date 2026-12-09. |
 | 28 | Chime | Staff AI/ML Engineer | San Francisco | [R-102923](https://boards.greenhouse.io/chime/jobs/8840205002?gh_jid=8840205002) | ML V5 | Not started | 2026-12-08 | Skip unless a credit-underwriting ML loop is intentional |
+
+## Added 2026-12-10
+
+These roles were not in the 2026-12-08 priority tables. Resume names are the same public labels as above.
+
+| Priority | Company | Exact role | Location | Official posting | Resume | Status | Last checked | Next action |
+|---:|---|---|---|---|---|---|---|---|
+| 29 | Afresh | Staff Forward Deployed Engineer | San Francisco hybrid or US remote | [Greenhouse 6108299004](https://job-boards.greenhouse.io/afresh/jobs/6108299004) | FDE V5 | Submitted | 2026-12-10 | Application date 2026-12-10. |
+| 30 | Cresta | Senior Forward Deployed Engineer, AI Agent | US remote | [Greenhouse 4759347008](https://job-boards.greenhouse.io/cresta/jobs/4759347008) | FDE V5 | Submitted | 2026-12-10 | Application date 2026-12-10. Backup. |
+| 31 | Eve | Forward Deployed Engineer | San Mateo/SF hybrid or US remote | [Greenhouse 4533260009](https://job-boards.greenhouse.io/eve/jobs/4533260009) | FDE V5 | Not submitted – pending candidate decision (40–50% travel; same vacancy as the closed Solutions Architect, AI Intake posting) | 2026-12-10 | Not submitted. Pending candidate decision. |
 
 ## Not in this tracker
 
@@ -76,6 +86,16 @@ Wave 1 submissions (Crucibl AI, Kastle, Brighterway, Invisible Technologies, Gui
 | 2026-12-08 | Rubrik | Submitted — confirmed | Employer thank-you page stated application received; Greenhouse confirmation email received. ML V5 used. |
 | 2026-12-08 | Robinhood | Security code issued | Greenhouse emailed application security code after submit attempt; Live/desktop needed to enter code and resubmit once. |
 | 2026-12-08 | Snowflake, FloQast, Upstart | Manual / Live | Captcha or site form completion deferred to Live desktop while candidate controls the machine. |
+| 2026-12-09 | Salient | Submitted | Application date 2026-12-09. Resume FDE V5. Role: AI Deployment Lead. |
+| 2026-12-10 | Afresh | Submitted | Application date 2026-12-10. Resume FDE V5. Role: Staff Forward Deployed Engineer. |
+| 2026-12-10 | Checkr | Submitted | Application date 2026-12-10. Resume ML V5. Role: Senior Machine Learning Engineer. |
+| 2026-12-10 | Hebbia | Submitted | Application date 2026-12-10. Resume FDE V5. Role: Forward Deployed Engineer. |
+| 2026-12-10 | Casca | Submitted | Application date 2026-12-10. Resume FDE V5. Role: Forward Deployed Engineer. |
+| 2026-12-10 | Iterable | Submitted | Application date 2026-12-10. Resume ML V5. Role: Senior Machine Learning Engineer, Agentic Evals and Self-Improvement. |
+| 2026-12-10 | Gusto | Submitted | Application date 2026-12-10. Resume ML V5. Role: Staff Software Engineer, ML Platform. |
+| 2026-12-10 | Cresta | Submitted | Application date 2026-12-10. Resume FDE V5. Role: Senior Forward Deployed Engineer, AI Agent. Backup. |
+| 2026-12-10 | Eve | Not submitted | Pending candidate decision (40–50% travel; same vacancy as the closed Solutions Architect, AI Intake posting). |
+| 2026-12-10 | Sycamore | Not submitted | Needs GitHub URL. |
 
 ## Earlier execution checkpoint — 2026-12-08 (superseded)
 
@@ -102,3 +122,10 @@ At the application-preparation checkpoint recorded in PR #2, Rubrik was confirme
 - FloQast: candidate confirmed salary-range acknowledgment. Final required-field and ML V5 attachment audit passed; submitted once. Official Lever thank-you page displayed “Application submitted!” for Staff Applied AI Engineer. Status: Submitted — confirmed, 2026-12-08.
 
 - Upstart: ML V5 PDF filename verified in native Chrome resume control despite browser DOM observation not exposing the file. Required fields completed from confirmed facts; submit clicked once. Employer replaced application form with “Thank you for applying!” confirming receipt for Principal Engineer, LLM (R-00507). Status: Submitted — confirmed, 2026-12-08.
+
+## Status checkpoint — 2026-12-10
+
+- Submitted on 2026-12-10: Afresh (Staff Forward Deployed Engineer, FDE V5); Checkr (Senior Machine Learning Engineer, ML V5); Hebbia (Forward Deployed Engineer, FDE V5); Casca (Forward Deployed Engineer, FDE V5); Iterable (Senior Machine Learning Engineer, Agentic Evals and Self-Improvement, ML V5); Gusto (Staff Software Engineer, ML Platform, ML V5); Cresta (Senior Forward Deployed Engineer, AI Agent, FDE V5, backup).
+- Submitted on 2026-12-09: Salient (AI Deployment Lead, FDE V5).
+- Not submitted: Eve, Forward Deployed Engineer — pending candidate decision (40–50% travel; same vacancy as the closed Solutions Architect, AI Intake posting). Sycamore, Forward Deployed Engineer — needs GitHub URL.
+- Status labels only. No confirmation text is stored for these rows.
