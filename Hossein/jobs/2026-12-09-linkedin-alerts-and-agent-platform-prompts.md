@@ -1,0 +1,17 @@
+# LinkedIn job alert activation and agent-platform application prompts — 2026-12-09
+
+## Prompt 1 — LinkedIn job preferences and alerts
+
+Act as my job-search assistant. Work from my existing LinkedIn account using only permitted, explicitly authorized integrations or native LinkedIn controls. If direct action is unavailable or prohibited, guide me through the exact manual steps instead; do not scrape, bypass restrictions, use session cookies, or request credentials.
+
+Inspect current Open to Work settings and job alerts first. Keep existing useful settings. Enable Open to Work if inactive; preserve current visibility if enabled, otherwise use Recruiters only. Prioritize full-time roles, Bay Area hybrid/on-site and US remote. Do not set salary limits or exclude roles below staff/principal level.
+
+Locate the AI Operations Strategist alert for Belmont, California (25-mile radius if available), retain/reactivate it, and enable daily email notifications. Create or update daily alerts for AI Engineer, Applied AI Engineer, Machine Learning Engineer, Agentic AI Engineer, AI Platform Engineer, Forward Deployed Engineer, AI Solutions Architect, AI Technical Lead, AI Strategist, AI Transformation, AI Product Manager and AI Engineering Manager. Group related searches where useful and supported, and include Senior/Staff/Principal as variants rather than hard filters. Avoid duplicate alerts. Do not delete useful alerts or change public profile text. Do not send messages or submit applications. Report exactly what was changed, what is still manual, and any limits or unsupported settings.
+
+## Prompt 2 — Agent Builder Platform application preparation
+
+Act as my senior AI job-application assistant in the local checkout of DeepSpringAI/job-preparation. Safely synchronize the repository without overwriting unrelated work. Read the two approved V5 resumes and existing application trackers.
+
+Target J.P. Morgan / JPMorganChase — Applied AI ML Director (Agent Builder Platform), Palo Alto. Find and verify the exact current official posting and requisition ID, compare the job description with both resumes, and distinguish it from the Applied AI ML Lead posting. Use Hossein/resumes/principal-ml-platform-resume-v5-approved.md as the initial resume selection, with the FDE V5 as a secondary reference. Prioritize actual enterprise agentic AI ownership, Python, LangChain/LangGraph, reusable patterns, permission-aware context and tool execution, evaluation, monitoring, distributed systems, and technical leadership. Do not invent a firmwide SDK, banking experience, people-management responsibilities, or other claims. Distinguish reference architecture/prototypes from production employer work.
+
+Check the latest application trackers for duplicates. If tailoring is beneficial, produce a private copy of the principal resume, preserving facts and leaving both approved masters unchanged. Prepare a concise recruiter response or application note, plus a short fit/gap assessment. Verify recruiter-provided application channels using trusted sources where possible and use the indicated legitimate application method. If a recruiter says no reply is necessary, use the verified application route rather than forcing an email response. Do not send or submit until I approve the final materials. Keep recruiter correspondence, personal details, application answers, and private artifacts out of Git; synchronize only non-sensitive public job metadata and status if appropriate. Report blockers and verification limitations.

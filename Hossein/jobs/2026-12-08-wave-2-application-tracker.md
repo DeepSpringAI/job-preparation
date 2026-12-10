@@ -1,6 +1,6 @@
 # Wave 2 — Bay Area AI application tracker
 
-Created: 2026-12-08. Research only. Nothing in this table has been submitted. This file is safe for a public repository: company, role, location, official posting, resume variant name, status, last checked date, and next action. No contact details, answers, or correspondence.
+Created: 2026-12-08. This file is safe for a public repository: company, role, location, official posting, resume variant name, status, last checked date, and next action. No contact details, answers, receipts, or correspondence.
 
 Resume names refer to the approved files and are labels only:
 
@@ -9,15 +9,19 @@ Resume names refer to the approved files and are labels only:
 
 Full notes are in [2026-12-08-wave-2-linkedin-job-search.md](2026-12-08-wave-2-linkedin-job-search.md).
 
+## Status vocabulary
+
+Not started; Reviewing; Needs candidate input; Ready for approval; Submitted — confirmed; Submitted — candidate reported; Submission unverified; Manual required; Blocked; Closed; Already applied; Recruiter response; Interview scheduled; Rejected; Offer; Withdrawn.
+
 ## Apply next
 
 | Priority | Company | Exact role | Location | Official posting | Resume | Status | Last checked | Next action |
 |---:|---|---|---|---|---|---|---|---|
-| 1 | Snowflake | Staff Forward Deployed Engineer, Frontier Engineering - Applied AI | Menlo Park; 25% customer onsite | [Ashby](https://jobs.ashbyhq.com/snowflake/33082967-4ade-4094-a267-9bb670c70ec7) | FDE V5 | Not started | 2026-12-08 | Apply with FDE V5 if 25% customer travel is acceptable |
-| 2 | FloQast | Staff Applied AI Engineer | San Jose, hybrid | [Lever](https://jobs.lever.co/floqast/76d47550-8c56-429c-a4cc-8e2e000fc22b) | ML V5 | Not started | 2026-12-08 | Apply with ML V5; ask for the base range, which was not on the posting |
-| 3 | Robinhood | Staff Machine Learning Engineer, AI Platform & Agentic Apps | Menlo Park, 3 days in office | [JR109259](https://boards.greenhouse.io/robinhood/jobs/8107212) | ML V5 | Not started | 2026-12-08 | Apply with ML V5 if 3 days in Menlo Park is acceptable; req first published 2026-09-19 |
-| 4 | Upstart | Principal Engineer, LLM | US remote | [R-00507](https://careers.upstart.com/jobs?gh_jid=8397201) | ML V5 | Not started | 2026-12-08 | Apply with ML V5 if a US-remote principal seat is wanted |
-| 5 | Rubrik | Staff AI Engineer, Enterprise Agentic Systems | Palo Alto | [11854](https://www.rubrik.com/company/careers/departments/job.8429777?gh_jid=8429777) | ML V5 | Not started | 2026-12-08 | Apply with ML V5; confirm office cadence |
+| 1 | Snowflake | Staff Forward Deployed Engineer, Frontier Engineering - Applied AI | Menlo Park; 25% customer onsite | [Ashby](https://jobs.ashbyhq.com/snowflake/33082967-4ade-4094-a267-9bb670c70ec7) | FDE V5 | Submitted — confirmed | 2026-12-08 | Application date 2026-12-08; employer Success page confirmed receipt after one submission; FDE V5 attachment verified; await recruiter response |
+| 2 | FloQast | Staff Applied AI Engineer | San Jose, hybrid | [Lever](https://jobs.lever.co/floqast/76d47550-8c56-429c-a4cc-8e2e000fc22b) | ML V5 | Submitted — confirmed | 2026-12-08 | Application date 2026-12-08; ML V5 attachment verified; submitted once after candidate acknowledgment; employer thank-you page confirmed receipt; await recruiter response |
+| 3 | Robinhood | Staff Machine Learning Engineer, AI Platform & Agentic Apps | Menlo Park, 3 days in office | [JR109259](https://boards.greenhouse.io/robinhood/jobs/8107212) | ML V5 | Submitted — confirmed | 2026-12-08 | Application date 2026-12-08; exact-role confirmation email independently verified; resume attachment not independently verifiable from receipt; do not resubmit |
+| 4 | Upstart | Principal Engineer, LLM | US remote | [R-00507](https://careers.upstart.com/jobs?gh_jid=8397201) | ML V5 | Submitted — confirmed | 2026-12-08 | Application date 2026-12-08; ML V5 attachment verified in Chrome; submitted once; employer thank-you message confirmed receipt; await recruiter response |
+| 5 | Rubrik | Staff AI Engineer, Enterprise Agentic Systems | Palo Alto | [11854](https://www.rubrik.com/company/careers/departments/job.8429777?gh_jid=8429777) | ML V5 | Submitted — confirmed | 2026-12-08 | Confirmed on employer thank-you page and Greenhouse confirmation email; await recruiter response |
 | 6 | Okta | Principal Software Engineer, Applied AI | San Francisco | [P26074_3582332](https://www.okta.com/company/careers/opportunity/8282012?gh_jid=8282012) | ML V5 | Not started | 2026-12-08 | Apply to this req only; it is not the July 2026 forward-deployed req |
 | 7 | Snorkel AI | Senior/Staff Applied AI Engineer - Enterprise AI Solutions | San Francisco hybrid, or US remote | [703](https://job-boards.greenhouse.io/snorkelai/jobs/6204368004) | FDE V5 | Not started | 2026-12-08 | Apply with FDE V5; prefer San Francisco hybrid unless remote is required |
 | 8 | BILL | Staff Applied AI Engineer | US remote-first; San Jose office | [5000](https://www.bill.com/job?6265813004&gh_jid=6265813004) | ML V5 | Not started | 2026-12-08 | Apply with ML V5; ask which of the three pay bands applies |
@@ -55,3 +59,42 @@ Full notes are in [2026-12-08-wave-2-linkedin-job-search.md](2026-12-08-wave-2-l
 ## Not in this tracker
 
 Wave 1 submissions (Crucibl AI, Kastle, Brighterway, Invisible Technologies, Guidewire) stay in the Wave 1 tracker. Palo Alto Networks and Rivian were on the Dec 7 shortlist and were not verified as open reqs today. Zip’s “AI Forward Deployed Engineer” postings were open and were not engineering seats. See the report’s section 4.
+
+## Audit log
+
+| Date | Company | Event | Evidence / next action |
+|---|---|---|---|
+| 2026-12-08 | All | Wave 2 research tracker created | All rows Not started. |
+| 2026-12-08 | Top five | Application preparation started | Official forms reopened; FDE V5 and ML V5 private PDFs generated outside the public repo; no submissions. |
+| 2026-12-08 | Snowflake | Ashby application form reviewed | Required: name, email, phone, resume, location, commute/relocation, recent employer, prior Snowflake employment, work authorization, sponsorship, privacy notice, interview-work-product acknowledgment; reCAPTCHA present; EEO voluntary. No employer bot-application ban found on the posting/form. |
+| 2026-12-08 | FloQast | Lever application form reviewed | Required: resume, name, email, phone, location, current company, LinkedIn, work-auth text, sponsorship, salary-ack text, San Jose commute, AI honeypot, AI-experience essay; hCaptcha present. Mark for candidate input; captcha may force Manual/Live. |
+| 2026-12-08 | Robinhood | Greenhouse questions reviewed | Required phone, work auth, sponsorship, prior Robinhood employment, office willingness, preferred office, relationships/outside-activity, government-official. Optional cover letter / LinkedIn / used-Robinhood. No candidate-bot ban found. |
+| 2026-12-08 | Upstart | Greenhouse questions reviewed | Required phone, current location (US/Canada), location preference, sponsorship, familiarity, how-heard, prior Upstart employment. Required EEO veteran field offers Decline. |
+| 2026-12-08 | Rubrik | Greenhouse questions reviewed | Required phone, privacy-notice Yes, NDA full-name agreement. Resume optional on schema but upload planned. EEO voluntary. |
+| 2026-12-08 | Top five | Pause — Needs candidate input | Phone and work-authorization/sponsorship answers are not in approved public materials; Wave 1 values were retained privately and are not available here. No application submitted. |
+| 2026-12-08 | Top five | Candidate answers received | Personal facts supplied in chat for form use only; not recorded in this public tracker. Preparation resumed. |
+| 2026-12-08 | Rubrik | Submitted — confirmed | Employer thank-you page stated application received; Greenhouse confirmation email received. ML V5 used. |
+| 2026-12-08 | Robinhood | Security code issued | Greenhouse emailed application security code after submit attempt; Live/desktop needed to enter code and resubmit once. |
+| 2026-12-08 | Snowflake, FloQast, Upstart | Manual / Live | Captcha or site form completion deferred to Live desktop while candidate controls the machine. |
+
+## Execution checkpoint — 2026-12-08 (top five)
+
+- Confirmed submitted: 5 (Snowflake, FloQast, Robinhood, Rubrik, Upstart). Manual / incomplete: 0.
+- Snowflake: FDE V5 attachment and all required fields checked; candidate personally completed acknowledgments; submitted once; employer Success page confirmed receipt. Application date: 2026-12-08.
+- Robinhood: exact-role employer confirmation email independently verified. Application date: 2026-12-08. Receipt does not identify uploaded resume; attachment remains independently unverified. No duplicate submission.
+- Rubrik: prior employer page and email confirmation retained; no new submission.
+- FloQast: draft filled and ML V5 upload confirmed successful; candidate personally completed AI CAPTCHA. Published recruiting policy permits AI help with truthful application materials. Candidate confirmed salary acknowledgment; submitted once and employer thank-you page displayed Application submitted. Application date: 2026-12-08.
+- Upstart: ML V5 attachment verified through native Chrome resume control; required fields audited; submitted once and employer displayed Thank you for applying. Application date: 2026-12-08. Earlier upload failure is resolved.
+- Next action: await recruiter responses; do not submit duplicates. Keep personal answers and receipts outside the public repository.
+
+## Recovery audit — 2026-12-08
+
+- Robinhood: independently read employer email confirming receipt for Staff Machine Learning Engineer, AI Platform & Agentic Apps. No attachment evidence included. No resubmission attempted.
+- Snowflake: independently verified FDE V5 filename, required responses, and candidate-completed acknowledgments. Clicked Submit once; employer displayed “Success” and confirmed the application was successfully submitted.
+- Upstart and FloQast remain unsubmitted; no confirmation evidence found in the authorized mailbox search.
+
+- FloQast: published recruiting AI-use policy read; factual form fields completed from approved materials and candidate confirmations; ML V5 PDF attachment displayed Success. Candidate-entered security field preserved. No submission attempted; salary-range acknowledgment pending.
+
+- FloQast: candidate confirmed salary-range acknowledgment. Final required-field and ML V5 attachment audit passed; submitted once. Official Lever thank-you page displayed “Application submitted!” for Staff Applied AI Engineer. Status: Submitted — confirmed, 2026-12-08.
+
+- Upstart: ML V5 PDF filename verified in native Chrome resume control despite browser DOM observation not exposing the file. Required fields completed from confirmed facts; submit clicked once. Employer replaced application form with “Thank you for applying!” confirming receipt for Principal Engineer, LLM (R-00507). Status: Submitted — confirmed, 2026-12-08.
