@@ -77,6 +77,10 @@ Wave 1 submissions (Crucibl AI, Kastle, Brighterway, Invisible Technologies, Gui
 | 2026-12-08 | Robinhood | Security code issued | Greenhouse emailed application security code after submit attempt; Live/desktop needed to enter code and resubmit once. |
 | 2026-12-08 | Snowflake, FloQast, Upstart | Manual / Live | Captcha or site form completion deferred to Live desktop while candidate controls the machine. |
 
+## Earlier execution checkpoint — 2026-12-08 (superseded)
+
+At the application-preparation checkpoint recorded in PR #2, Rubrik was confirmed submitted and Snowflake, FloQast, Robinhood, and Upstart required manual completion. Candidate input was no longer outstanding. The subsequent confirmed submissions below supersede that checkpoint; do not resubmit any of the five.
+
 ## Execution checkpoint — 2026-12-08 (top five)
 
 - Confirmed submitted: 5 (Snowflake, FloQast, Robinhood, Rubrik, Upstart). Manual / incomplete: 0.
@@ -91,9 +95,9 @@ Wave 1 submissions (Crucibl AI, Kastle, Brighterway, Invisible Technologies, Gui
 
 - Robinhood: independently read employer email confirming receipt for Staff Machine Learning Engineer, AI Platform & Agentic Apps. No attachment evidence included. No resubmission attempted.
 - Snowflake: independently verified FDE V5 filename, required responses, and candidate-completed acknowledgments. Clicked Submit once; employer displayed “Success” and confirmed the application was successfully submitted.
-- Upstart and FloQast remain unsubmitted; no confirmation evidence found in the authorized mailbox search.
+- Earlier recovery checkpoint (superseded by the confirmations below): Upstart and FloQast were still unsubmitted; no confirmation evidence had been found in the authorized mailbox search.
 
-- FloQast: published recruiting AI-use policy read; factual form fields completed from approved materials and candidate confirmations; ML V5 PDF attachment displayed Success. Candidate-entered security field preserved. No submission attempted; salary-range acknowledgment pending.
+- FloQast: published recruiting AI-use policy read; factual form fields completed from approved materials and candidate confirmations; ML V5 PDF attachment displayed Success. Candidate-entered security field preserved. At that intermediate checkpoint, no submission had been attempted; salary-range acknowledgment was pending (resolved below).
 
 - FloQast: candidate confirmed salary-range acknowledgment. Final required-field and ML V5 attachment audit passed; submitted once. Official Lever thank-you page displayed “Application submitted!” for Staff Applied AI Engineer. Status: Submitted — confirmed, 2026-12-08.
 
