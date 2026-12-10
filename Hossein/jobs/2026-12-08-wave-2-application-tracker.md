@@ -66,6 +66,23 @@ These roles were not in the 2026-12-08 priority tables. Resume names are the sam
 | 30 | Cresta | Senior Forward Deployed Engineer, AI Agent | US remote | [Greenhouse 4759347008](https://job-boards.greenhouse.io/cresta/jobs/4759347008) | FDE V5 | Submitted | 2026-12-10 | Application date 2026-12-10. Backup. |
 | 31 | Eve | Forward Deployed Engineer | San Mateo/SF hybrid or US remote | [Greenhouse 4533260009](https://job-boards.greenhouse.io/eve/jobs/4533260009) | FDE V5 | Not submitted – pending candidate decision (40–50% travel; same vacancy as the closed Solutions Architect, AI Intake posting) | 2026-12-10 | Not submitted. Pending candidate decision. |
 
+## Added 2026-12-09
+
+These roles were not in the 2026-12-08 priority tables. Resume names are the same public labels as above when a version was recorded.
+
+| Priority | Company | Exact role | Location | Official posting | Resume | Status | Last checked | Next action |
+|---:|---|---|---|---|---|---|---|---|
+| 32 | Agilent | Senior DevOps Engineer, AI Automation | | | ML V5 | Submitted | 2026-12-09 | Application date 2026-12-09. |
+| 33 | Distyl AI | AI Engineer, Lead | | | FDE V5 | Submitted | 2026-12-09 | Application date 2026-12-09. |
+| 34 | Lam Research | AI Solutions Lead | | | ML V5 | Submitted | 2026-12-09 | Application date 2026-12-09. |
+| 35 | Arta Finance | Machine Learning Engineer, AI Agent Platform | | | ML V5 | Submitted | 2026-12-09 | Application date 2026-12-09. |
+| 36 | Cisco | AI Operations Engineering Technical Leader | | | ML V5 | Submitted | 2026-12-09 | Application date 2026-12-09. |
+| 37 | Abby Care | Senior Applied AI Engineer | | | ML V5 | Submitted | 2026-12-09 | Application date 2026-12-09. |
+| 38 | Zoox | Lead AI Engineer, Enterprise, Data & AI | | | | Closed | 2026-12-09 | Position closed 2026-12-09. |
+| 39 | Workday | Principal/Senior AI Engineer | | | | Closed | 2026-12-09 | Position closed 2026-12-09. |
+| 40 | Salesforce | Applied AI Architect | | | | Closed | 2026-12-09 | Position closed 2026-12-09. |
+| 41 | JPMorganChase | Applied AI ML Lead | | | | Not submitted by agent – site verification blocked; candidate applying directly | 2026-12-09 | Not submitted. Candidate applying directly. |
+
 ## Not in this tracker
 
 Wave 1 submissions (Crucibl AI, Kastle, Brighterway, Invisible Technologies, Guidewire) stay in the Wave 1 tracker. Palo Alto Networks and Rivian were on the Dec 7 shortlist and were not verified as open reqs today. Zip’s “AI Forward Deployed Engineer” postings were open and were not engineering seats. See the report’s section 4.
@@ -96,6 +113,16 @@ Wave 1 submissions (Crucibl AI, Kastle, Brighterway, Invisible Technologies, Gui
 | 2026-12-10 | Cresta | Submitted | Application date 2026-12-10. Resume FDE V5. Role: Senior Forward Deployed Engineer, AI Agent. Backup. |
 | 2026-12-10 | Eve | Not submitted | Pending candidate decision (40–50% travel; same vacancy as the closed Solutions Architect, AI Intake posting). |
 | 2026-12-10 | Sycamore | Not submitted | Needs GitHub URL. |
+| 2026-12-09 | Agilent | Submitted | Application date 2026-12-09. Resume ML V5. Role: Senior DevOps Engineer, AI Automation. |
+| 2026-12-09 | Distyl AI | Submitted | Application date 2026-12-09. Resume FDE V5. Role: AI Engineer, Lead. |
+| 2026-12-09 | Lam Research | Submitted | Application date 2026-12-09. Resume ML V5. Role: AI Solutions Lead. |
+| 2026-12-09 | Arta Finance | Submitted | Application date 2026-12-09. Resume ML V5. Role: Machine Learning Engineer, AI Agent Platform. |
+| 2026-12-09 | Cisco | Submitted | Application date 2026-12-09. Resume ML V5. Role: AI Operations Engineering Technical Leader. |
+| 2026-12-09 | Abby Care | Submitted | Application date 2026-12-09. Resume ML V5. Role: Senior Applied AI Engineer. |
+| 2026-12-09 | Zoox | Closed | Position closed 2026-12-09. Role: Lead AI Engineer, Enterprise, Data & AI. |
+| 2026-12-09 | Workday | Closed | Position closed 2026-12-09. Role: Principal/Senior AI Engineer. |
+| 2026-12-09 | Salesforce | Closed | Position closed 2026-12-09. Role: Applied AI Architect. |
+| 2026-12-09 | JPMorganChase | Not submitted | Not submitted by agent – site verification blocked; candidate applying directly. Role: Applied AI ML Lead. |
 
 ## Earlier execution checkpoint — 2026-12-08 (superseded)
 
@@ -126,6 +153,7 @@ At the application-preparation checkpoint recorded in PR #2, Rubrik was confirme
 ## Status checkpoint — 2026-12-10
 
 - Submitted on 2026-12-10: Afresh (Staff Forward Deployed Engineer, FDE V5); Checkr (Senior Machine Learning Engineer, ML V5); Hebbia (Forward Deployed Engineer, FDE V5); Casca (Forward Deployed Engineer, FDE V5); Iterable (Senior Machine Learning Engineer, Agentic Evals and Self-Improvement, ML V5); Gusto (Staff Software Engineer, ML Platform, ML V5); Cresta (Senior Forward Deployed Engineer, AI Agent, FDE V5, backup).
-- Submitted on 2026-12-09: Salient (AI Deployment Lead, FDE V5).
-- Not submitted: Eve, Forward Deployed Engineer — pending candidate decision (40–50% travel; same vacancy as the closed Solutions Architect, AI Intake posting). Sycamore, Forward Deployed Engineer — needs GitHub URL.
+- Submitted on 2026-12-09: Salient (AI Deployment Lead, FDE V5); Agilent (Senior DevOps Engineer, AI Automation, ML V5); Distyl AI (AI Engineer, Lead, FDE V5); Lam Research (AI Solutions Lead, ML V5); Arta Finance (Machine Learning Engineer, AI Agent Platform, ML V5); Cisco (AI Operations Engineering Technical Leader, ML V5); Abby Care (Senior Applied AI Engineer, ML V5).
+- Closed on 2026-12-09: Zoox (Lead AI Engineer, Enterprise, Data & AI); Workday (Principal/Senior AI Engineer); Salesforce (Applied AI Architect).
+- Not submitted: Eve, Forward Deployed Engineer — pending candidate decision (40–50% travel; same vacancy as the closed Solutions Architect, AI Intake posting). Sycamore, Forward Deployed Engineer — needs GitHub URL. JPMorganChase, Applied AI ML Lead — not submitted by agent; site verification blocked; candidate applying directly.
 - Status labels only. No confirmation text is stored for these rows.
