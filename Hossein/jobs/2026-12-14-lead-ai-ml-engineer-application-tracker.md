@@ -10,7 +10,7 @@ Public status metadata only. Private recruiter correspondence, contact details, 
 | Location | San Jose, California; advertised on-site |
 | Employment | Contract; duration and rate unconfirmed |
 | Application | Not submitted — candidate intends to apply after resume tailoring |
-| Resume | Tailored version pending; recommended starting point is Principal AI Engineer resume |
+| Resume | Use the single master resume, Hossein/resumes/master-resume.md (from 2026-12-14, used for every application; earlier principal and FDE variants retired) |
 | Recruiter response | Pending candidate instruction; no reply sent |
 | Interview | Not scheduled |
 

@@ -9,7 +9,7 @@ Public status metadata only. Private recruiter correspondence, contact details, 
 | Role | AI Architect (Forward-Deployed Engineering) |
 | Location | Bay Area, California; advertised on-site |
 | Application | Not submitted — candidate intends to apply after resume tailoring |
-| Resume | Tailored version pending; start with FDE resume and incorporate verified principal-level architecture experience |
+| Resume | Use the single master resume, Hossein/resumes/master-resume.md (from 2026-12-14, used for every application; earlier FDE and principal variants retired) |
 | Recruiter response | Pending candidate instruction; no reply sent |
 | Interview | Not scheduled |
 
