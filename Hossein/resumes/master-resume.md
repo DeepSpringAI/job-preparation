@@ -16,10 +16,10 @@ Principal engineer with 15+ years building production software, including 8+ yea
 
 ## Experience
 
-### Brazen Lab — Head of AI Research & Engineering
+### Brazen Lab (early-stage AI research startup) — AI Research Engineer
 Jun 2026 – Present
 
-- Leading AI research and engineering focused on cutting the cost of LLM training and inference and making high-performance compute widely accessible.
+- Research and engineering focused on cutting the cost of LLM training and inference and making high-performance compute widely accessible.
 - Developed stochastic low-precision optimization and ultra-low-bit ternary quantization techniques that improve memory efficiency and throughput while preserving model quality.
 - Architected an LLM-based compatibility layer that maps CUDA-centric workloads onto AWS Trainium and the Neuron stack. Presented the architecture and benchmarks directly to AWS technical and partner teams to qualify pilot customers.
 
