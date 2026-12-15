@@ -9,22 +9,21 @@ Public status metadata only. Private recruiter correspondence, contact details, 
 | Role | Lead AI/ML Engineer |
 | Location | San Jose, California; advertised on-site |
 | Employment | Contract; duration and rate unconfirmed |
-| Application | Not submitted — candidate intends to apply after resume tailoring |
-| Resume | Tailored version pending; recommended starting point is Principal AI Engineer resume |
-| Recruiter response | Pending candidate instruction; no reply sent |
+| Application | Resume submitted to recruiter by email on 2026-12-14; end-client submission unconfirmed |
+| Resume | [Single master resume PDF](https://github.com/DeepSpringAI/job-preparation/blob/b5ce47de9c977518434e63d57022ee103dae4f7b/Hossein/resumes/master-resume.pdf) — candidate-approved replacement for prior variants |
+| Recruiter response | Initial reply sent in original thread; awaiting recruiter response |
 | Interview | Not scheduled |
 
 ## Next actions
 
-- [ ] Tailor resume to verified experience and role requirements.
-- [ ] Prepare requested skills matrix using candidate-verified experience and ratings.
-- [ ] Candidate reviews and approves resume and response.
+- [x] Locate and verify candidate-approved consolidated master resume.
+- [x] Send recruiter reply and attach master resume; sent message and PDF attachment verified.
+- [ ] Prepare requested skills matrix using candidate-verified experience and ratings; not included in initial reply.
 - [ ] Clarify end client, contract duration, rate and working arrangements.
-- [ ] Reply to original recruiter thread only when candidate instructs, attaching approved resume as appropriate.
-- [ ] Record submission and recruiter response when verified.
+- [ ] Record recruiter response and end-client submission when verified.
 
-## Related pending application
+## Related application
 
 - [AI Architect (FDE), Bay Area](2026-12-14-ai-architect-fde-application-tracker.md)
 
-No application or recruiter contact was performed as part of this tracking update.
+The recruiter email submission is confirmed; no client submission or interview is confirmed.
