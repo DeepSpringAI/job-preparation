@@ -1,5 +1,10 @@
 # job-preparation
 
+## Current application materials
+
+- [Only résumé to submit](Hossein/resumes/Hossein_Akhlaghpour_Resume.pdf) · [Verification](Hossein/resumes/README.md)
+- [20 openings and Cursor instructions](Hossein/jobs/2026-12-16-cursor-applications.md)
+
 ## Interview Preparation
 
 - [Ingestion and System Design Terminology](docs/interview-terminology-ingestion.md)
