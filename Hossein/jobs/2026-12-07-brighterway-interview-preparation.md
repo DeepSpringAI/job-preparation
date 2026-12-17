@@ -2,7 +2,7 @@
 
 Reviewed: 2026-12-07. Role: Forward Deployed Engineer.
 Official posting: https://jobs.ashbyhq.com/brighterway/d1d43691-4598-4677-80c4-4c6331adf8b7
-Resume: [Forward-Deployed AI Engineer — approved V5](../resumes/forward-deployed-ai-resume-v5-approved.md).
+Resume: [Master resume](../resumes/master-resume.md). From 2026-12-14, this single master resume is used for every application; the Forward-Deployed AI Engineer V5 resume is retired ([archived copy](../resumes/retired/forward-deployed-ai-resume-v5-approved.md)).
 
 ## Confirmed job requirements
 
