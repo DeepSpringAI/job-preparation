@@ -1,11 +1,15 @@
 # Hossein Akhlaghpour
 
-**Principal AI Engineer | Applied AI, Enterprise AI Systems & Hands-on Software Engineering**  
+**Principal AI Engineer & Forward Deployed Engineer | Applied AI, Enterprise AI Systems & Hands-on Software Engineering**  
 San Francisco Bay Area, CA | hossein.akhlaghpour@gmail.com | https://linkedin.com/in/hosseinakhlaghpour
+
+## Objective
+
+Forward Deployed Engineer. Client-facing applied AI and hands-on software engineering with enterprise customers, from discovery through production deployment.
 
 ## Summary
 
-Principal AI engineer and hands-on software engineer with 15+ years of production software engineering and 8+ years shipping machine learning systems. Architected and delivered an enterprise AI platform serving 100+ firms and processing approximately 600,000 monthly queries, and reduced deal-screening time from 4–5 days to under three hours. Built agentic AI systems, secure retrieval pipelines, LLM evaluation frameworks and distributed cloud services. Worked directly with enterprise customers from discovery through production deployment. Earlier work includes production ML pipelines, real-time dispatch software, embedded and distributed systems, and high-volume data platforms. Comfortable owning both model quality and the software that has to run reliably around it: services, pipelines, scheduling, storage, and operational constraints.
+Principal AI engineer and hands-on software engineer with 15+ years of production software engineering and 8+ years shipping machine learning systems. Architected and delivered an enterprise AI platform serving 100+ firms and processing approximately 600,000 monthly queries, and reduced deal-screening time from 4–5 days to under three hours. Built agentic AI systems, secure retrieval pipelines, LLM evaluation frameworks and distributed cloud services. Worked directly with enterprise customers from discovery through production deployment. Earlier work includes production ML pipelines, real-time dispatch software, embedded and distributed systems, and high-volume data platforms. Comfortable owning both model quality and the software that has to run reliably around it: services, pipelines, scheduling, storage, and operational constraints. Objective: Forward Deployed Engineer. At Intapp I worked directly with clients and performed the Forward Deployed Engineer role; that was not my official Intapp title.
 
 ## Core Skills
 
@@ -14,7 +18,7 @@ Principal AI engineer and hands-on software engineer with 15+ years of productio
 - **Data and distributed systems:** AWS, Spark, Kafka, RabbitMQ, HBase, Solr, PostgreSQL, Amazon RDS, DynamoDB, vector databases
 - **Machine learning:** PyTorch, TensorFlow, Keras, XGBoost, CatBoost, U-Net, LSTM, contextual bandits, NER, MLflow, Kubeflow
 - **Platform and MLOps:** Terraform, Langfuse, LangSmith, Grafana and observability; shadow and canary releases
-- **Customer delivery:** discovery and solution design, pilots and proofs of concept, executive and technical presentations, integration with enterprise systems, security reviews
+- **Customer delivery:** forward-deployed client work, discovery and solution design, pilots and proofs of concept, executive and technical presentations, integration with enterprise systems, security reviews
 
 ## Experience
 
@@ -27,6 +31,9 @@ Early-stage AI infrastructure startup | June 2026 – Present
 ### Intapp — Principal Machine Learning Engineer, Enterprise AI Platform
 Jan 2021 – Jun 2026
 
+Performed client-facing Forward Deployed Engineer work with enterprise customers. Official title: Principal Machine Learning Engineer, Enterprise AI Platform.
+
+- **Forward Deployed Engineer work:** Worked directly with enterprise clients and performed the Forward Deployed Engineer role, from discovery and workflow mapping through integration, security review, production deployment, and customer escalations. Official Intapp title: Principal Machine Learning Engineer, Enterprise AI Platform.
 - **Customer to platform:** Embedded with 3 private-equity design partners to map deal workflows, then turned what I learned into the architecture for a multi-tenant agentic AI platform (Python, FastAPI, LangGraph). It grew to 100+ enterprise firms and about 1,500 monthly active deal professionals running about 600K queries a month, on a design built to scale to 10,000 tenants.
 - **Workflow impact:** Cut deal screening from 4–5 days to under 3 hours across 70M+ CRM and document records. This drove about $4M in influenced ARR and a 15% renewal and expansion lift at pilot firms.
 - **Secure retrieval architecture:** Designed hybrid retrieval and reranking that enforces legal ethical walls and row-level access controls, with zero data leaking between tenants. Led customer security and InfoSec reviews. Accuracy rose from 72% to 91% on a 1,200-case evaluation suite, with median latency under 2.5 seconds.
