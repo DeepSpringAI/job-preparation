@@ -9,11 +9,12 @@ Forward Deployed Engineer. Client-facing applied AI and hands-on software engine
 
 ## Summary
 
-Principal AI engineer and hands-on software engineer with 15+ years of production software engineering and 8+ years shipping machine learning systems. Architected and delivered an enterprise AI platform serving 100+ firms and processing approximately 600,000 monthly queries, and reduced deal-screening time from 4–5 days to under three hours. Built agentic AI systems, secure retrieval pipelines, LLM evaluation frameworks and distributed cloud services. Worked directly with enterprise customers from discovery through production deployment. Earlier work includes production ML pipelines, real-time dispatch software, embedded and distributed systems, and high-volume data platforms. Comfortable owning both model quality and the software that has to run reliably around it: services, pipelines, scheduling, storage, and operational constraints. Objective: Forward Deployed Engineer. At Intapp I worked directly with clients and performed the Forward Deployed Engineer role; that was not my official Intapp title.
+Principal AI engineer and hands-on software engineer with 15+ years in production software engineering and 8+ years shipping ML systems. Architected and delivered an enterprise AI platform serving 100+ firms and processing approximately 600,000 monthly queries, reducing deal screening from 4–5 days to under three hours. Built secure agentic AI, retrieval pipelines, LLM evaluation frameworks and distributed cloud services, with a focus on AI safety, adversarial red-teaming, guardrails and production reliability. Worked directly with enterprise customers from discovery through deployment; earlier experience spans real-time, embedded and high-volume distributed systems.
 
 ## Core Skills
 
 - **AI architecture:** agentic systems (LangGraph, tool calling), RAG and hybrid search with reranking, multi-tenant isolation, model routing, semantic caching, quantization, AWS Trainium/Neuron
+- **AI Safety & Guardrails (Advanced):** prompt injection detection and mitigation (direct and indirect), jailbreak testing and LLM red-teaming, content safety classifier integration, hallucination detection and mitigation, topical control and scope enforcement
 - **Software engineering:** Python, Java, C++, Spring, SQL, TypeScript; FastAPI, REST and gRPC services, event-driven systems; Docker, Kubernetes; testing, CI/CD, code review
 - **Data and distributed systems:** AWS, Spark, Kafka, RabbitMQ, HBase, Solr, PostgreSQL, Amazon RDS, DynamoDB, vector databases
 - **Machine learning:** PyTorch, TensorFlow, Keras, XGBoost, CatBoost, U-Net, LSTM, contextual bandits, NER, MLflow, Kubeflow
@@ -31,12 +32,13 @@ Early-stage AI infrastructure startup | June 2026 – Present
 ### Intapp — Principal Machine Learning Engineer, Enterprise AI Platform
 Jan 2021 – Jun 2026
 
-Performed client-facing Forward Deployed Engineer work with enterprise customers. Official title: Principal Machine Learning Engineer, Enterprise AI Platform.
-
-- **Forward Deployed Engineer work:** Worked directly with enterprise clients and performed the Forward Deployed Engineer role, from discovery and workflow mapping through integration, security review, production deployment, and customer escalations. Official Intapp title: Principal Machine Learning Engineer, Enterprise AI Platform.
+- **Forward Deployed Engineer work:** Worked directly with enterprise clients in a forward-deployed capacity, from discovery and workflow mapping through integration, security review, production deployment and customer escalations.
 - **Customer to platform:** Embedded with 3 private-equity design partners to map deal workflows, then turned what I learned into the architecture for a multi-tenant agentic AI platform (Python, FastAPI, LangGraph). It grew to 100+ enterprise firms and about 1,500 monthly active deal professionals running about 600K queries a month, on a design built to scale to 10,000 tenants.
 - **Workflow impact:** Cut deal screening from 4–5 days to under 3 hours across 70M+ CRM and document records. This drove about $4M in influenced ARR and a 15% renewal and expansion lift at pilot firms.
 - **Secure retrieval architecture:** Designed hybrid retrieval and reranking that enforces legal ethical walls and row-level access controls, with zero data leaking between tenants. Led customer security and InfoSec reviews. Accuracy rose from 72% to 91% on a 1,200-case evaluation suite, with median latency under 2.5 seconds.
+- **LLM security and adversarial testing:** Designed defense-in-depth guardrails against direct and indirect prompt injection, separating trusted instructions from retrieved content and enforcing authorized tool execution. Developed jailbreak testing and LLM red-teaming suites with adversarial regression tests for release evaluation.
+- **Content safety and topical control:** Integrated input and output content safety classifiers with allow, refuse and escalate policies. Enforced enterprise scope through intent classification, domain constraints, tool authorization and out-of-scope handling.
+- **Hallucination detection and mitigation:** Designed evidence-grounded generation with citations, claim-level verification, structured output validation and abstention or human review for insufficient evidence; evaluated groundedness and unsupported claims.
 - **Production engineering and LLMOps:** Built automated evaluation that blocks regressions before release, plus CI/CD, shadow and canary rollouts, and observability (MLflow, Langfuse, Grafana). Tool-call failures fell 60%, and caching plus model routing cut model spend 35%.
 - **Integrations and legal GenAI:** Built APIs and connectors linking the platform with customers' CRM, email and document systems. Shipped auditable legal narrative-generation workflows with human review, and a transformer NER pipeline over 5M+ emails at 0.93 F1.
 - **Technical leadership:** Set architecture standards and ran design reviews across ML, backend and product teams. Mentored engineers and acted as the technical point of contact for strategic customer escalations.
