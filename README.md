@@ -2,6 +2,7 @@
 
 ## Current application materials
 
+- [December 25 — seven additional openings and Cursor instructions](Hossein/jobs/2026-12-25-cursor-applications.md)
 - [Only résumé to submit](Hossein/resumes/Hossein_Akhlaghpour_Resume.pdf) · [Verification](Hossein/resumes/README.md)
 - [20 openings and Cursor instructions](Hossein/jobs/2026-12-16-cursor-applications.md)
 
