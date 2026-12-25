@@ -2,7 +2,7 @@
 
 Reviewed: 2026-12-07. Role: Forward Deployed Engineer.
 Official posting: https://jobs.ashbyhq.com/kastle/a4bd5818-3b58-4e6d-880c-2c4ca2d989f6
-Resume: [Forward-Deployed AI Engineer — approved V5](../resumes/forward-deployed-ai-resume-v5-approved.md).
+Resume: [Master resume](../resumes/master-resume.md). From 2026-12-14, this single master resume is used for every application; the Forward-Deployed AI Engineer V5 resume is retired ([archived copy](../resumes/retired/forward-deployed-ai-resume-v5-approved.md)).
 
 ## Confirmed job requirements
 

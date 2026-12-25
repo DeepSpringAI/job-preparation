@@ -1,7 +1,7 @@
 # Honeycomb.io — Staff AI Operations Lead interview preparation
 
 Reviewed 2026-12-08. Official source: https://job-boards.greenhouse.io/honeycomb/jobs/5449331008
-Resume: [approved Resume A](../resumes/forward-deployed-ai-resume-v5-approved.md).
+Resume: [Master resume](../resumes/master-resume.md). From 2026-12-14, this single master resume is used for every application; the earlier Resume A (Forward-Deployed AI Engineer V5) is retired ([archived copy](../resumes/retired/forward-deployed-ai-resume-v5-approved.md)).
 
 ## Confirmed posting requirements
 
