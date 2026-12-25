@@ -55,7 +55,7 @@ San Francisco, CA | Nov 2010 – Apr 2013
 - Led 10 software engineers delivering a large-scale advertising analytics and conversion-tracking platform processing approximately 50 billion records per month.
 - Supported high-volume data-processing architecture using HBase, Solr, Amazon RDS and DynamoDB.
 
-### eBay — Senior Software Architect
+### eBay — Software Engineer
 Brisbane, CA | Jun 2009 – Nov 2010
 
 - Led development of a merchant reporting platform providing daily reports to more than 6,000 merchants.
@@ -80,4 +80,4 @@ Jun 2026 – Present
 
 ## Education
 
-**University of Cincinnati** — Master of Science in Physics
+**University of Cincinnati** — Master of Science in Physics | October 1998 – June 2003
