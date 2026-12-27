@@ -10,6 +10,6 @@ Includes AI Safety & Guardrails: prompt injection mitigation, jailbreak testing 
 
 The prior December 22 version is archived as [PDF](archive/Hossein_Akhlaghpour_Resume_2026-12-22_pre_ai_safety.pdf) and [Markdown](archive/Hossein_Akhlaghpour_Resume_2026-12-22_pre_ai_safety.md).
 
-SHA-256: `a4b471d991c379f51d0250959a5c6633b63cc78ea6473dda4b613058058ddac8`
+SHA-256: `d01dbd234935a2a6967a61e6733456ac577e067c5525afc00dc7d5a5e24e1467`
 
 From the repository root, run `git fetch origin main` and compare `git show origin/main:Hossein/resumes/Hossein_Akhlaghpour_Resume.pdf | shasum -a 256` with `shasum -a 256 Hossein/resumes/Hossein_Akhlaghpour_Resume.pdf`. Read the checksum from current main. Only use matching bytes. Older copies and previous branch links are historical.
