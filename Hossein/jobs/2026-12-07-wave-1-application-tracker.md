@@ -4,8 +4,8 @@ Created: 2026-12-07. This is a public repository; keep only non-sensitive status
 
 ## Resume sources
 
-- [Forward-Deployed AI Engineer — approved V5](../resumes/forward-deployed-ai-resume-v5-approved.md) (FDE)
-- [Principal Applied AI / ML Engineer — approved V5](../resumes/principal-ml-platform-resume-v5-approved.md) (ML)
+- **Current (from 2026-12-14): [Master resume](../resumes/master-resume.md).** This single resume is used for every application.
+- Retired 2026-12-14, do not use: [Forward-Deployed AI Engineer — V5](../resumes/retired/forward-deployed-ai-resume-v5-approved.md) (FDE) and [Principal Applied AI / ML Engineer — V5](../resumes/retired/principal-ml-platform-resume-v5-approved.md) (ML). The "Resume" column below records which version was used at the time.
 
 ## Applications
 

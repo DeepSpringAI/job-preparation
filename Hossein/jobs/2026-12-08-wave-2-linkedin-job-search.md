@@ -4,7 +4,7 @@ Research date: 2026-12-08 (America/Los_Angeles). This is research only. Nothing 
 
 Sources checked today: Hossein’s Gmail LinkedIn job-alert messages, public Greenhouse / Ashby / Lever job APIs, and official career pages. LinkedIn was not scraped. A LinkedIn URL appears only when it was in an email that was actually read, or on a public page that was actually opened.
 
-Scoring uses only the two approved resumes: [FDE v5](../resumes/forward-deployed-ai-resume-v5-approved.md) and [ML v5](../resumes/principal-ml-platform-resume-v5-approved.md). Rubric: technical and resume alignment 35, seniority and ownership 20, interview-prep value 20, industry relevance 15, location and work arrangement 10. Interview format is an estimate unless the posting documents it.
+Scoring used the two approved resumes of the time, [FDE v5](../resumes/retired/forward-deployed-ai-resume-v5-approved.md) and [ML v5](../resumes/retired/principal-ml-platform-resume-v5-approved.md), both retired on 2026-12-14. From 2026-12-14, a single [master resume](../resumes/master-resume.md) is used for every application. Rubric: technical and resume alignment 35, seniority and ownership 20, interview-prep value 20, industry relevance 15, location and work arrangement 10. Interview format is an estimate unless the posting documents it.
 
 Geography preference is the San Francisco–San Jose corridor. US-remote roles are labeled remote. Frontier-lab employers named for deferral (OpenAI, Anthropic, Google DeepMind, Meta, NVIDIA, and similar labs such as Waymo, Scale, Together, Perplexity, Odyssey, Pramaana, and Black Forest Labs) were not added as targets.
 

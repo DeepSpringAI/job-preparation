@@ -16,8 +16,7 @@ Act as my senior AI job-search research agent. Work in my local checkout of http
 
 ### Sources
 Read:
-- `Hossein/resumes/forward-deployed-ai-resume-v5-approved.md` (Resume A)
-- `Hossein/resumes/principal-ml-platform-resume-v5-approved.md` (Resume B)
+- `Hossein/resumes/master-resume.md` (the single master resume, used for every application from 2026-12-14; the former Resume A `forward-deployed-ai-resume-v5-approved.md` and Resume B `principal-ml-platform-resume-v5-approved.md` are retired in `Hossein/resumes/retired/`)
 - `Hossein/jobs/2026-12-07-wave-1-application-tracker.md`
 - `Hossein/jobs/2026-12-07-bay-area-ai-job-search.md`
 - Existing job search reports and any newer application trackers in Hossein/.

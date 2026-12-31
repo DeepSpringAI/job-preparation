@@ -1,11 +1,11 @@
 # Codex execution prompt — Wave 1
 
-Act as my job application execution agent. Work in the local checkout of https://github.com/DeepSpringAI/job-preparation using the built-in browser or permitted computer-use tools. Pull the latest changes safely; inspect git status first and preserve unrelated work. Read this prompt, both approved V5 resumes, the Wave 1 tracker and the existing job-search report. Do not use older resume drafts.
+Act as my job application execution agent. Work in the local checkout of https://github.com/DeepSpringAI/job-preparation using the built-in browser or permitted computer-use tools. Pull the latest changes safely; inspect git status first and preserve unrelated work. Read this prompt, the master resume, the Wave 1 tracker and the existing job-search report. Do not use older resume drafts.
 
 ## Sources and exact role mapping
 
-Resume A: `Hossein/resumes/forward-deployed-ai-resume-v5-approved.md`
-Resume B: `Hossein/resumes/principal-ml-platform-resume-v5-approved.md`
+Master resume (use for every application from 2026-12-14): `Hossein/resumes/master-resume.md`
+Retired, do not use: former Resume A `Hossein/resumes/retired/forward-deployed-ai-resume-v5-approved.md` and former Resume B `Hossein/resumes/retired/principal-ml-platform-resume-v5-approved.md`
 Tracker: `Hossein/jobs/2026-12-07-wave-1-application-tracker.md`
 
 Process in this order:
@@ -21,7 +21,7 @@ Process in this order:
 - Inspect local repo and tracker, check previous applications and duplicate requisitions (including any available candidate history with permission). Verify each exact position is open, its location and its current application instructions, including AI-use, automation and candidate-authorship rules. If closed, mark Closed; do not substitute another opening without approval.
 - Use authorized browser interaction only; do not bypass access restrictions, CAPTCHA, login challenges, terms or rate limits. Ask me to sign in or complete security checks directly; never ask for passwords or tokens. If automation is prohibited or permission is unclear in a material way, stop at manual handoff. Never evade employer rules by switching tools or manually simulating prohibited automation.
 - Confirm the candidate-approved V5 claims are accurate and externally shareable before uploading, especially the reported CRM rollout/customer counts, screening turnaround, and MLflow usage. Do not introduce proposed benchmark targets, fabricated facts or missing details as achievements. Do not edit the master resumes; if a material correction is needed, show the proposed change for approval.
-- For permitted employers, generate a polished ATS-readable PDF from Resume A (Resume B only where later explicitly approved and permitted). Aim for two pages, single column, standard fonts, selectable text, readable margins, no clipping, correct headings and links. Verify visually and extract text to confirm content matches the approved Markdown. Keep PDFs and personal application data outside the public repository (local ignored directory or private storage). Use a professional filename such as Hossein_Akhlaghpour_Forward_Deployed_AI_Engineer.pdf.
+- For permitted employers, generate a polished ATS-readable PDF from the master resume (Hossein/resumes/master-resume.md), the single resume used for every application from 2026-12-14. Aim for two pages, single column, standard fonts, selectable text, readable margins, no clipping, correct headings and links. Verify visually and extract text to confirm content matches the approved Markdown. Keep PDFs and personal application data outside the public repository (local ignored directory or private storage). Use a professional filename such as Hossein_Akhlaghpour_Resume.pdf.
 
 ## Phase 2 — Prepare applications
 

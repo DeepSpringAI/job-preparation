@@ -2,7 +2,7 @@
 
 Reviewed: 2026-12-07. Role: Staff Software Engineer (Forward Deployed).
 Official posting: https://job-boards.greenhouse.io/invisibletech/jobs/4697593101
-Resume: [Forward-Deployed AI Engineer — approved V5](../resumes/forward-deployed-ai-resume-v5-approved.md).
+Resume: [Master resume](../resumes/master-resume.md). From 2026-12-14, this single master resume is used for every application; the Forward-Deployed AI Engineer V5 resume is retired ([archived copy](../resumes/retired/forward-deployed-ai-resume-v5-approved.md)).
 
 ## Confirmed job requirements
 

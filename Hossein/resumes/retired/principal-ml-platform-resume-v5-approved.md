@@ -1,3 +1,5 @@
+> **RETIRED (2026-12-14): Do not use. Use master-resume.md for all applications.**
+
 # Hossein Akhlaghpour
 **Principal Applied AI / Machine Learning Engineer | ML Platforms & Distributed Systems**
 
