@@ -6,6 +6,13 @@
 
 Keep three cues in front of you — **three design partners → 100+ firms**, **what would stop a release**, and **why women’s health now**. Aim to give the recruiter a clear reason to recommend you to the hiring manager. Leave at least five minutes for questions.
 
+### Call checklist
+
+- **Before the call**, check which résumé went with the application. The submitted version is unverified. Use the [current résumé](../Hossein/resumes/README.md) for practice.
+- **Open with Intapp.** Explain how the screening platform grew from three design partners to more than 100 firms. Have one example of a failed safety test that would stop a release.
+- **Connect Vitachain to Midi.** Describe what working with wearable data taught you about interpreting health measurements and why that matters to you in women’s health.
+- **At minute 25**, leave room for the recruiter’s follow-ups and your [questions about the team](#questions-for-the-recruiter).
+
 ### Practice this opener aloud
 
 > I’m a hands-on AI engineer with over 15 years in software. At Intapp I worked with three private equity firms to understand why screening a deal took days. I designed a Python platform that helped bring that down to under three hours and grew to serve over 100 firms. The part I’m proudest of is how we made it safe for teams to use sensitive documents. We checked what each person could access, showed the evidence behind answers and built tests that could block a release. Earlier, at Vitachain, I worked with wearable data for blood pressure applications. Midi brings those interests together for me. I’d like to help clinicians spend less time reconstructing a patient’s history while keeping them in control of decisions.
