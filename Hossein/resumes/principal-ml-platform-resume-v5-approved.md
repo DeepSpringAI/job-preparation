@@ -56,7 +56,7 @@ San Francisco, CA | Nov 2010 – Apr 2013
 - Led 10 software engineers delivering an advertising analytics and conversion-tracking platform processing approximately 50 billion records per month using HBase, Solr and AWS data services.
 
 ### Earlier Experience
-- **eBay — Senior Software Architect** | Jun 2009 – Nov 2010: Led development of reporting services for 6,000+ merchants.
+- **eBay — Software Engineer** | Jun 2009 – Nov 2010: Led development of reporting services for 6,000+ merchants.
 - **Danisco — Senior Software Engineer** | Jul 2008 – Jun 2009: Integrated enterprise search and supported migration of 50,000+ documents.
 
 ## Independent Research & Projects
@@ -72,4 +72,4 @@ Jun 2026 – Present
 
 ## Education
 
-**University of Cincinnati** — Master of Science in Physics
+**University of Cincinnati** — Master of Science in Physics | October 1998 – June 2003
